@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Funding grants for new research into AI and mental health",
-      "url": "https://openai.com/index/ai-mental-health-research-grants",
-      "description": "OpenAI is awarding up to $2 million in grants for research at the intersection of AI and mental health. The program supports projects that study real-world risks, benefits, and applications to improve safety and well-being.",
-      "published": "Mon, 01 Dec 2025 12:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 13,
-      "impact_score": 11,
-      "story_type": "BUSINESS",
-      "pre_filter_score": 24,
-      "content_id": "cand-483e4b6ab1e7b9ff",
+      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+      "url": "https://openai.com/index/cloudflare-cyber",
+      "description": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality.",
+      "published": "Wed, 21 Oct 2026 00:00:00 GMT",
+      "freshness_score": 6,
+      "relevance_score": 14,
+      "impact_score": 3,
+      "story_type": "SECURITY",
+      "pre_filter_score": 23,
+      "content_id": "cand-7263ed2b39f18173",
       "selection_meta": {
-        "rank": 2,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
-        "category": "DATA_RESEARCH",
-        "quality_score": 52,
-        "why_selected": "DATA_RESEARCH — SURPRISING, USEFUL, PROVABLE (score 52/100)",
+        "slot": "morning",
+        "slot_label": "Morning discovery",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 50,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 50/100)",
         "source": "OpenAI News"
       }
     }
