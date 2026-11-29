@@ -47,6 +47,11 @@
         "CURIOSITY",
         "INTERNET_HUMAN_TECH_BEHAVIOR"
       ]
+    },
+    "night": {
+      "status": "NO_QUALITY_POST",
+      "label": "Maximum push",
+      "categories": null
     }
   },
   "selected_count": 1
