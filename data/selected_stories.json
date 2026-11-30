@@ -1,26 +1,26 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
-      "url": "https://openai.com/index/cloudflare-cyber",
-      "description": "Cloudflare uses OpenAI Daybreak to investigate vulnerabilities and propose fixes for review. Its developers use Codex to build faster and improve code quality.",
-      "published": "Wed, 21 Oct 2026 00:00:00 GMT",
-      "freshness_score": 6,
-      "relevance_score": 14,
-      "impact_score": 3,
-      "story_type": "SECURITY",
-      "pre_filter_score": 23,
-      "content_id": "cand-7263ed2b39f18173",
+      "title": "Choco automates food distribution with AI agents",
+      "url": "https://openai.com/index/choco",
+      "description": "How Choco used OpenAI APIs to streamline food distribution, boost productivity, and unlock growth—an in-depth customer story on real-world AI impact.",
+      "published": "Mon, 27 Apr 2026 00:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 18,
+      "impact_score": 7,
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 25,
+      "content_id": "cand-d6510a3e2bd30886",
       "selection_meta": {
         "rank": 1,
         "total": null,
         "slot": "morning",
         "slot_label": "Morning discovery",
         "category": "EVERGREEN_VALUE",
-        "quality_score": 50,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 50/100)",
+        "quality_score": 64,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 64/100)",
         "source": "OpenAI News"
       }
     }

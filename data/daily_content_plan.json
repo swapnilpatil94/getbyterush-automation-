@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-7263ed2b39f18173",
-      "topic": "Cloudflare links vulnerability discovery to defense with OpenAI",
+      "content_id": "cand-d6510a3e2bd30886",
+      "topic": "Choco automates food distribution with AI agents",
       "category": "EVERGREEN_VALUE",
-      "score": 50,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 50/100)",
+      "score": 64,
+      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 64/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/cloudflare-cyber",
+      "source_url": "https://openai.com/index/choco",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -22,36 +22,8 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-7263ed2b39f18173",
+      "content_id": "cand-d6510a3e2bd30886",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "NO_QUALITY_POST",
-      "label": "Freshness",
-      "categories": [
-        "LAST_24H"
-      ]
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "NO_QUALITY_POST",
-      "label": "Maximum push",
-      "categories": null
     }
   },
   "selected_count": 1
