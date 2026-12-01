@@ -17,6 +17,21 @@
       "render_status": "PENDING",
       "telegram_status": "PENDING",
       "publish_status": "PENDING"
+    },
+    {
+      "rank": 2,
+      "slot": "afternoon",
+      "content_id": "cand-47a2c45683c51ff8",
+      "topic": "We're rolling out a new model training control for Search Services History.",
+      "category": "LAST_24H",
+      "score": 51,
+      "reason": "LAST_24H — SURPRISING, PROVABLE (score 51/100)",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "editorial_status": "FAILED",
+      "render_status": "PENDING",
+      "telegram_status": "PENDING",
+      "publish_status": "PENDING"
     }
   ],
   "slots": {
@@ -32,7 +47,12 @@
         "EXPERIMENT",
         "PRODUCT_TOOL"
       ]
+    },
+    "afternoon": {
+      "status": "SELECTED",
+      "content_id": "cand-47a2c45683c51ff8",
+      "label": "Freshness"
     }
   },
-  "selected_count": 1
+  "selected_count": 2
 }

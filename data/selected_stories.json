@@ -2,26 +2,26 @@
   "date": "2026-12-01",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
-      "url": "https://openai.com/index/forecasting-misuse",
-      "description": "OpenAI researchers collaborated with Georgetown University’s Center for Security and Emerging Technology and the Stanford Internet Observatory to investigate how large language models might be misused for disinformation purposes. The collaboration included an October 2021 workshop bringing together 30 disinformation researchers, machine learning experts, and policy analysts, and culminated in a co-authored report building on more than a year of research. This report outlines the threats that language models pose to the information environment if used to augment disinformation campaigns and introduces a framework for analyzing potential mitigations. Read the full report here.",
-      "published": "Wed, 11 Jan 2023 08:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 6,
+      "source": "Google AI Blog",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "freshness_score": 10,
+      "relevance_score": 12,
+      "impact_score": 3,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 22,
-      "content_id": "cand-dc07c2b809f21a76",
+      "pre_filter_score": 25,
+      "content_id": "cand-47a2c45683c51ff8",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 62,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 62/100)",
-        "source": "OpenAI News"
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 51,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 51/100)",
+        "source": "Google AI Blog"
       }
     }
   ]
