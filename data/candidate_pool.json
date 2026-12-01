@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:21:36.867012+00:00",
+  "updated_at": "2026-12-01T14:46:04.346445+00:00",
   "candidates": [
     {
       "content_id": "cand-25d7b047c047ae0f",
@@ -5998,7 +5998,7 @@
         "website_demo_possible": false,
         "visual_demo_possible": true
       },
-      "status": "POOLED",
+      "status": "EDITORIAL_REJECTED",
       "score": 75,
       "raw": {
         "source": "NVIDIA Blog",
@@ -6011,7 +6011,8 @@
         "impact_score": 12,
         "story_type": "AI_AGENTS",
         "pre_filter_score": 30
-      }
+      },
+      "rejected_at": "2026-12-01T14:46:04.346382+00:00"
     },
     {
       "content_id": "cand-af60250adb38b2d6",

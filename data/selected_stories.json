@@ -2,26 +2,26 @@
   "date": "2026-12-01",
   "stories": [
     {
-      "source": "Google AI Blog",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "published": "Mon, 30 Nov 2026 15:00:00 +0000",
-      "freshness_score": 10,
-      "relevance_score": 12,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 25,
-      "content_id": "cand-47a2c45683c51ff8",
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
+      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
+      "description": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic [&#8230;]",
+      "published": "Mon, 16 Nov 2026 16:00:25 +0000",
+      "freshness_score": 0,
+      "relevance_score": 18,
+      "impact_score": 12,
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 30,
+      "content_id": "cand-1ed98f7206fdf993",
       "selection_meta": {
-        "rank": 2,
+        "rank": 3,
         "total": null,
-        "slot": "afternoon",
-        "slot_label": "Freshness",
-        "category": "LAST_24H",
-        "quality_score": 51,
-        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 51/100)",
-        "source": "Google AI Blog"
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 75,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, NEW, PROVABLE, EXPLAINABLE (score 75/100)",
+        "source": "NVIDIA Blog"
       }
     }
   ]
