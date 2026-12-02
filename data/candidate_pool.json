@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T01:46:00.649905+00:00",
+  "updated_at": "2026-12-02T08:16:00.111406+00:00",
   "candidates": [
     {
       "content_id": "cand-25d7b047c047ae0f",
@@ -5870,7 +5870,7 @@
         "website_demo_possible": false,
         "visual_demo_possible": false
       },
-      "status": "POOLED",
+      "status": "EDITORIAL_REJECTED",
       "score": 60,
       "raw": {
         "source": "Google AI Blog",
@@ -5883,7 +5883,8 @@
         "impact_score": 5,
         "story_type": "MODEL_UPDATE",
         "pre_filter_score": 28
-      }
+      },
+      "rejected_at": "2026-12-02T08:16:00.111351+00:00"
     },
     {
       "content_id": "cand-67a0637e667eea87",
