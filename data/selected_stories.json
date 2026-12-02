@@ -2,26 +2,26 @@
   "date": "2026-12-02",
   "stories": [
     {
-      "source": "Google AI Blog",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "description": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared [&#8230;]",
+      "published": "Tue, 01 Dec 2026 10:00:04 +0000",
       "freshness_score": 8,
-      "relevance_score": 15,
-      "impact_score": 5,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 28,
-      "content_id": "cand-ece14f9ab535c27d",
+      "relevance_score": 20,
+      "impact_score": 7,
+      "story_type": "BUSINESS",
+      "pre_filter_score": 35,
+      "content_id": "cand-08d336ab628bfb89",
       "selection_meta": {
-        "rank": 2,
+        "rank": 3,
         "total": null,
-        "slot": "afternoon",
-        "slot_label": "Freshness",
+        "slot": "night",
+        "slot_label": "Maximum push",
         "category": "LAST_24H",
-        "quality_score": 56,
-        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 56/100)",
-        "source": "Google AI Blog"
+        "quality_score": 66,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 66/100)",
+        "source": "NVIDIA Blog"
       }
     }
   ]
