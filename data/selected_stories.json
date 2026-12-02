@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-      "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
-      "description": "In its MLPerf benchmarks debut, with results released today, the NVIDIA Vera Rubin platform delivers leading performance across training, post-training and agentic inference. NVIDIA swept every MLPerf Training v6.1 benchmark and, in its first MLPerf Endpoints submission, delivered more than 10x generational gains in throughput per watt for agentic AI — measuring how much agentic [&#8230;]",
-      "published": "Mon, 16 Nov 2026 16:00:25 +0000",
+      "source": "OpenAI News",
+      "title": "From assistance to execution: How enterprises put AI to work",
+      "url": "https://openai.com/index/how-enterprises-put-ai-to-work",
+      "description": "OpenAI research reveals how enterprises are adopting agentic AI, using ChatGPT and Codex, and how frontier firms are pulling ahead in AI adoption.",
+      "published": "Wed, 12 Aug 2026 06:00:00 GMT",
       "freshness_score": 0,
       "relevance_score": 18,
-      "impact_score": 12,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 30,
-      "content_id": "cand-1ed98f7206fdf993",
+      "impact_score": 4,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 22,
+      "content_id": "cand-e4ba58f9de407cd3",
       "selection_meta": {
-        "rank": 3,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
+        "slot": "morning",
+        "slot_label": "Morning discovery",
         "category": "EVERGREEN_VALUE",
-        "quality_score": 75,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, NEW, PROVABLE, EXPLAINABLE (score 75/100)",
-        "source": "NVIDIA Blog"
+        "quality_score": 62,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 62/100)",
+        "source": "OpenAI News"
       }
     }
   ]

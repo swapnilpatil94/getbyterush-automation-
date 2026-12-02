@@ -1,48 +1,18 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-dc07c2b809f21a76",
-      "topic": "Forecasting potential misuses of language models for disinformation campaigns and how to reduce risk",
+      "content_id": "cand-e4ba58f9de407cd3",
+      "topic": "From assistance to execution: How enterprises put AI to work",
       "category": "EVERGREEN_VALUE",
       "score": 62,
       "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 62/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/forecasting-misuse",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "afternoon",
-      "content_id": "cand-47a2c45683c51ff8",
-      "topic": "We're rolling out a new model training control for Search Services History.",
-      "category": "LAST_24H",
-      "score": 51,
-      "reason": "LAST_24H — SURPRISING, PROVABLE (score 51/100)",
-      "source": "Google AI Blog",
-      "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 3,
-      "slot": "night",
-      "content_id": "cand-1ed98f7206fdf993",
-      "topic": "NVIDIA Sweeps MLPerf Training and Endpoints as Vera Rubin Debuts With Leading Performance",
-      "category": "EVERGREEN_VALUE",
-      "score": 75,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, NEW, PROVABLE, EXPLAINABLE (score 75/100)",
-      "source": "NVIDIA Blog",
-      "source_url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
+      "source_url": "https://openai.com/index/how-enterprises-put-ai-to-work",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -52,35 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-dc07c2b809f21a76",
+      "content_id": "cand-e4ba58f9de407cd3",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "SELECTED",
-      "content_id": "cand-47a2c45683c51ff8",
-      "label": "Freshness"
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-1ed98f7206fdf993",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 3
+  "selected_count": 1
 }
