@@ -2,26 +2,26 @@
   "date": "2026-12-03",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
-      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
-      "description": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, [&#8230;]",
-      "published": "Tue, 01 Dec 2026 10:00:02 +0000",
-      "freshness_score": 8,
-      "relevance_score": 17,
-      "impact_score": 5,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 30,
-      "content_id": "cand-9d4cb4cbeafbe821",
+      "source": "OpenAI News",
+      "title": "New funding to build towards AGI",
+      "url": "https://openai.com/index/march-funding-updates",
+      "description": "Today we’re announcing new funding—$40B at a $300B post-money valuation, which enables us to push the frontiers of AI research even further, scale our compute infrastructure, and deliver increasingly powerful tools for the 500 million people who use ChatGPT every week.",
+      "published": "Mon, 31 Mar 2025 15:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 18,
+      "impact_score": 9,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 27,
+      "content_id": "cand-b65d7c7c6af7de67",
       "selection_meta": {
-        "rank": 2,
+        "rank": 3,
         "total": null,
-        "slot": "afternoon",
-        "slot_label": "Freshness",
-        "category": "LAST_24H",
-        "quality_score": 60,
-        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 60/100)",
-        "source": "NVIDIA Blog"
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 61,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 61/100)",
+        "source": "OpenAI News"
       }
     }
   ]
