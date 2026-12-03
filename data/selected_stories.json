@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
-      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
-      "description": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared [&#8230;]",
-      "published": "Tue, 01 Dec 2026 10:00:04 +0000",
-      "freshness_score": 8,
-      "relevance_score": 20,
-      "impact_score": 7,
-      "story_type": "BUSINESS",
-      "pre_filter_score": 35,
-      "content_id": "cand-08d336ab628bfb89",
+      "source": "OpenAI News",
+      "title": "Designing AI agents to resist prompt injection",
+      "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection",
+      "description": "How ChatGPT defends against prompt injection and social engineering by constraining risky actions and protecting sensitive data in agent workflows.",
+      "published": "Wed, 11 Mar 2026 11:30:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 18,
+      "impact_score": 4,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 22,
+      "content_id": "cand-fe3e604578612cb9",
       "selection_meta": {
-        "rank": 3,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
-        "category": "LAST_24H",
-        "quality_score": 66,
-        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 66/100)",
-        "source": "NVIDIA Blog"
+        "slot": "morning",
+        "slot_label": "Morning discovery",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 62,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 62/100)",
+        "source": "OpenAI News"
       }
     }
   ]
