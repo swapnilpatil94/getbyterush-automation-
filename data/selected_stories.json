@@ -2,26 +2,26 @@
   "date": "2026-12-04",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "Measuring AI’s capability to accelerate biological research",
-      "url": "https://openai.com/index/accelerating-biological-research-in-the-wet-lab",
-      "description": "OpenAI introduces a real-world evaluation framework to measure how AI can accelerate biological research in the wet lab. Using GPT-5 to optimize a molecular cloning protocol, the work explores both the promise and risks of AI-assisted experimentation.",
-      "published": "Tue, 16 Dec 2025 08:00:00 GMT",
-      "freshness_score": 0,
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "description": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+      "published": "Tue, 01 Dec 2026 10:00:47 +0000",
+      "freshness_score": 8,
       "relevance_score": 16,
-      "impact_score": 10,
+      "impact_score": 4,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 26,
-      "content_id": "cand-b224ef45c46ec6aa",
+      "pre_filter_score": 28,
+      "content_id": "cand-9a3b02551738748a",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 61,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 61/100)",
-        "source": "OpenAI News"
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 59,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 59/100)",
+        "source": "NVIDIA Blog"
       }
     }
   ]
