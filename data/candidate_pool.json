@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T14:45:47.742145+00:00",
+  "updated_at": "2026-12-04T20:10:12.212358+00:00",
   "candidates": [
     {
       "content_id": "cand-4f0314e86eadd381",
@@ -6058,7 +6058,50 @@
         "story_type": "MODEL_UPDATE",
         "pre_filter_score": 10
       }
+    },
+    {
+      "content_id": "cand-0a63943e86237c05",
+      "topic": "Expanding AI access for California’s public servants",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "content_type": "LAST_24H",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "discovered_at": "2026-12-04T20:10:12.211943+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 5,
+      "novelty": 2,
+      "visual_potential": 6,
+      "curiosity_score": 4,
+      "save_score": 8,
+      "share_score": 4,
+      "information_value": 10,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": true
+      },
+      "status": "POOLED",
+      "score": 60,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+        "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+        "freshness_score": 10,
+        "relevance_score": 11,
+        "impact_score": 5,
+        "story_type": "MODEL_UPDATE",
+        "pre_filter_score": 26
+      }
     }
   ],
-  "count": 140
+  "count": 141
 }
