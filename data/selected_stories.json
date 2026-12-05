@@ -3,24 +3,24 @@
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Expanding Daybreak as the Cyber Defense Window Narrows",
-      "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
-      "description": "Meet GPT-5.6-Cyber, OpenAI’s cybersecurity-specific model available through Daybreak Red for authorized vulnerability research, exploit validation, and security testing.",
-      "published": "Mon, 10 Aug 2026 10:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 20,
-      "impact_score": 6,
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "freshness_score": 10,
+      "relevance_score": 11,
+      "impact_score": 5,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 26,
-      "content_id": "cand-0b8ef8d6fe2a0736",
+      "content_id": "cand-0a63943e86237c05",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 60,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 60/100)",
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 57,
+        "why_selected": "LAST_24H — SURPRISING, USEFUL, PROVABLE (score 57/100)",
         "source": "OpenAI News"
       }
     }
