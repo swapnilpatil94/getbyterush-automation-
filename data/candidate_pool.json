@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:58:53.054215+00:00",
+  "updated_at": "2026-12-05T23:40:37.188527+00:00",
   "candidates": [
     {
       "content_id": "cand-7263ed2b39f18173",
@@ -5974,7 +5974,50 @@
         "story_type": "MODEL_UPDATE",
         "pre_filter_score": 19
       }
+    },
+    {
+      "content_id": "cand-e6d138a418ef5355",
+      "topic": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "content_type": "LAST_24H",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "discovered_at": "2026-12-05T23:40:37.188131+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 4,
+      "novelty": 0,
+      "visual_potential": 3,
+      "curiosity_score": 0,
+      "save_score": 5,
+      "share_score": 3,
+      "information_value": 6,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 38,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+        "freshness_score": 8,
+        "relevance_score": 6,
+        "impact_score": 0,
+        "story_type": "TECH_NEWS",
+        "pre_filter_score": 14
+      }
     }
   ],
-  "count": 138
+  "count": 139
 }
