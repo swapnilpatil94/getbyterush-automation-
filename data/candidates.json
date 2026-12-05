@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:30:29.463162+00:00",
+  "generated_at": "2026-12-05T14:58:52.961529+00:00",
   "count": 80,
   "stories": [
     {
@@ -27,18 +27,6 @@
       "pre_filter_score": 26
     },
     {
-      "source": "OpenAI News",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "freshness_score": 6,
-      "relevance_score": 7,
-      "impact_score": 5,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 18
-    },
-    {
       "source": "NVIDIA Blog",
       "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
@@ -49,18 +37,6 @@
       "impact_score": 5,
       "story_type": "RESEARCH",
       "pre_filter_score": 16
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-      "freshness_score": 6,
-      "relevance_score": 6,
-      "impact_score": 3,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 15
     },
     {
       "source": "NVIDIA Blog",
@@ -112,18 +88,6 @@
     },
     {
       "source": "OpenAI News",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "published": "Wed, 02 Dec 2026 08:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 16,
-      "impact_score": 0,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 21
-    },
-    {
-      "source": "OpenAI News",
       "title": "The demand for frontier intelligence",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
@@ -133,6 +97,18 @@
       "impact_score": 2,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 20
+    },
+    {
+      "source": "OpenAI News",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "freshness_score": 5,
+      "relevance_score": 7,
+      "impact_score": 5,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 17
     },
     {
       "source": "NVIDIA Blog",
@@ -145,6 +121,18 @@
       "impact_score": 5,
       "story_type": "TECH_NEWS",
       "pre_filter_score": 15
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "freshness_score": 5,
+      "relevance_score": 6,
+      "impact_score": 3,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 14
     },
     {
       "source": "NVIDIA Blog",
@@ -960,6 +948,18 @@
       "relevance_score": 12,
       "impact_score": 7,
       "story_type": "RESEARCH",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Third-party cyber evaluations involving OpenAI models",
+      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
+      "description": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
+      "published": "Tue, 04 Aug 2026 19:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 16,
+      "impact_score": 3,
+      "story_type": "MODEL_UPDATE",
       "pre_filter_score": 19
     }
   ]

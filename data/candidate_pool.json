@@ -1,50 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T14:46:22.979172+00:00",
+  "updated_at": "2026-12-05T14:58:53.054215+00:00",
   "candidates": [
-    {
-      "content_id": "cand-dd6b1a0de55151b4",
-      "topic": "European Leaders Turn to NVIDIA Vera CPUs to Build Local Infrastructure",
-      "title": "European Leaders Turn to NVIDIA Vera CPUs to Build Local Infrastructure",
-      "summary": "Nebius and Nscale are among global technology partners looking to NVIDIA Vera CPUs to build the next wave of infrastructure. Their momentum reflects rapid advancements in agentic computing. Agents do more than generate answers: they retrieve information, run software tools, execute code and evaluate results. Each step depends on fast CPU processing. Vera accelerates that [&#8230;]",
-      "content_type": "EVERGREEN_VALUE",
-      "source": "NVIDIA Blog",
-      "source_url": "https://blogs.nvidia.com/blog/european-leaders-vera-cpu-infrastructure/",
-      "published_at": "Tue, 20 Oct 2026 10:30:11 +0000",
-      "discovered_at": "2026-10-21T10:56:50.474915+00:00",
-      "evidence_available": true,
-      "evergreen": true,
-      "timeliness": 3,
-      "novelty": 0,
-      "visual_potential": 3,
-      "curiosity_score": 0,
-      "save_score": 7,
-      "share_score": 3,
-      "information_value": 10,
-      "credibility": 5,
-      "experiment_possible": false,
-      "reel_readiness": {
-        "screen_recording_possible": false,
-        "product_demo_possible": false,
-        "mobile_demo_possible": false,
-        "website_demo_possible": false,
-        "visual_demo_possible": false
-      },
-      "status": "POOLED",
-      "score": 44,
-      "raw": {
-        "source": "NVIDIA Blog",
-        "title": "European Leaders Turn to NVIDIA Vera CPUs to Build Local Infrastructure",
-        "url": "https://blogs.nvidia.com/blog/european-leaders-vera-cpu-infrastructure/",
-        "description": "Nebius and Nscale are among global technology partners looking to NVIDIA Vera CPUs to build the next wave of infrastructure. Their momentum reflects rapid advancements in agentic computing. Agents do more than generate answers: they retrieve information, run software tools, execute code and evaluate results. Each step depends on fast CPU processing. Vera accelerates that [&#8230;]",
-        "published": "Tue, 20 Oct 2026 10:30:11 +0000",
-        "freshness_score": 6,
-        "relevance_score": 10,
-        "impact_score": 2,
-        "story_type": "AI_AGENTS",
-        "pre_filter_score": 18
-      }
-    },
     {
       "content_id": "cand-7263ed2b39f18173",
       "topic": "Cloudflare links vulnerability discovery to defense with OpenAI",
@@ -1132,49 +1089,6 @@
         "impact_score": 3,
         "story_type": "TECH_NEWS",
         "pre_filter_score": 13
-      }
-    },
-    {
-      "content_id": "cand-594fa247e20769b0",
-      "topic": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-      "summary": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
-      "content_type": "INTERNET_HUMAN_TECH_BEHAVIOR",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-      "published_at": "Fri, 11 Sep 2026 10:00:00 GMT",
-      "discovered_at": "2026-11-21T13:58:12.823947+00:00",
-      "evidence_available": true,
-      "evergreen": false,
-      "timeliness": 0,
-      "novelty": 0,
-      "visual_potential": 3,
-      "curiosity_score": 8,
-      "save_score": 5,
-      "share_score": 8,
-      "information_value": 10,
-      "credibility": 5,
-      "experiment_possible": false,
-      "reel_readiness": {
-        "screen_recording_possible": false,
-        "product_demo_possible": false,
-        "mobile_demo_possible": false,
-        "website_demo_possible": false,
-        "visual_demo_possible": false
-      },
-      "status": "POOLED",
-      "score": 49,
-      "raw": {
-        "source": "OpenAI News",
-        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-        "description": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
-        "published": "Fri, 11 Sep 2026 10:00:00 GMT",
-        "freshness_score": 0,
-        "relevance_score": 12,
-        "impact_score": 7,
-        "story_type": "MODEL_UPDATE",
-        "pre_filter_score": 19
       }
     },
     {
@@ -6017,7 +5931,50 @@
         "story_type": "TECH_NEWS",
         "pre_filter_score": 19
       }
+    },
+    {
+      "content_id": "cand-594fa247e20769b0",
+      "topic": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+      "summary": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
+      "content_type": "INTERNET_HUMAN_TECH_BEHAVIOR",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+      "published_at": "Fri, 11 Sep 2026 10:00:00 GMT",
+      "discovered_at": "2026-12-05T14:58:53.054132+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 0,
+      "novelty": 0,
+      "visual_potential": 3,
+      "curiosity_score": 8,
+      "save_score": 5,
+      "share_score": 8,
+      "information_value": 10,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 49,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+        "description": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
+        "published": "Fri, 11 Sep 2026 10:00:00 GMT",
+        "freshness_score": 0,
+        "relevance_score": 12,
+        "impact_score": 7,
+        "story_type": "MODEL_UPDATE",
+        "pre_filter_score": 19
+      }
     }
   ],
-  "count": 139
+  "count": 138
 }
