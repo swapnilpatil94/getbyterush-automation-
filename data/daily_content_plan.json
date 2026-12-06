@@ -1,48 +1,18 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-0b8ef8d6fe2a0736",
-      "topic": "Expanding Daybreak as the Cyber Defense Window Narrows",
+      "content_id": "cand-12b3952eefef8738",
+      "topic": "Why language models hallucinate",
       "category": "EVERGREEN_VALUE",
       "score": 60,
       "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 60/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "afternoon",
-      "content_id": "cand-0a63943e86237c05",
-      "topic": "Expanding AI access for California’s public servants",
-      "category": "LAST_24H",
-      "score": 57,
-      "reason": "LAST_24H — SURPRISING, USEFUL, PROVABLE (score 57/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 3,
-      "slot": "night",
-      "content_id": "cand-5e81d7e3cec1c911",
-      "topic": "Continuously hardening ChatGPT Atlas against prompt injection",
-      "category": "EVERGREEN_VALUE",
-      "score": 60,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 60/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/hardening-atlas-against-prompt-injection",
+      "source_url": "https://openai.com/index/why-language-models-hallucinate",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -52,35 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-0b8ef8d6fe2a0736",
+      "content_id": "cand-12b3952eefef8738",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "SELECTED",
-      "content_id": "cand-0a63943e86237c05",
-      "label": "Freshness"
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-5e81d7e3cec1c911",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 3
+  "selected_count": 1
 }
