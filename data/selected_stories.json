@@ -2,26 +2,26 @@
   "date": "2026-12-06",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "description": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has [&#8230;]",
-      "published": "Tue, 01 Dec 2026 10:00:02 +0000",
-      "freshness_score": 8,
-      "relevance_score": 12,
-      "impact_score": 9,
-      "story_type": "RESEARCH",
-      "pre_filter_score": 29,
-      "content_id": "cand-2c664a13cb1a2a44",
+      "source": "OpenAI News",
+      "title": "Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol",
+      "url": "https://openai.com/index/buy-it-in-chatgpt",
+      "description": "We’re taking first steps toward agentic commerce in ChatGPT with new ways for people, AI agents, and businesses to shop together.",
+      "published": "Mon, 29 Sep 2025 00:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 18,
+      "impact_score": 3,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 21,
+      "content_id": "cand-4eaa8825a78f3068",
       "selection_meta": {
-        "rank": 2,
+        "rank": 3,
         "total": null,
-        "slot": "afternoon",
-        "slot_label": "Freshness",
-        "category": "LAST_24H",
-        "quality_score": 54,
-        "why_selected": "LAST_24H — SURPRISING, NEW, PROVABLE (score 54/100)",
-        "source": "NVIDIA Blog"
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 60,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 60/100)",
+        "source": "OpenAI News"
       }
     }
   ]
