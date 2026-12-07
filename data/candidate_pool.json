@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T05:34:09.583895+00:00",
+  "updated_at": "2026-12-07T08:16:43.648752+00:00",
   "candidates": [
     {
       "content_id": "cand-53d4a08290373b43",
@@ -4409,7 +4409,7 @@
         "website_demo_possible": false,
         "visual_demo_possible": false
       },
-      "status": "POOLED",
+      "status": "EDITORIAL_REJECTED",
       "score": 62,
       "raw": {
         "source": "NVIDIA Blog",
@@ -4422,7 +4422,8 @@
         "impact_score": 2,
         "story_type": "TECH_NEWS",
         "pre_filter_score": 28
-      }
+      },
+      "rejected_at": "2026-12-07T08:16:43.648689+00:00"
     },
     {
       "content_id": "cand-dca164bacc34c99d",

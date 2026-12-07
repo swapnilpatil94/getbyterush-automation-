@@ -2,26 +2,26 @@
   "date": "2026-12-07",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "The builder’s guide to GPT‑5.6",
-      "url": "https://openai.com/index/builders-guide-to-gpt-5-6",
-      "description": "Learn how startups use GPT-5.6 to build faster, more cost-efficient AI agents with smarter model selection and new Responses API capabilities.",
-      "published": "Thu, 13 Aug 2026 11:00:00 GMT",
-      "freshness_score": 0,
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "description": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and [&#8230;]",
+      "published": "Tue, 01 Dec 2026 23:13:57 +0000",
+      "freshness_score": 9,
       "relevance_score": 17,
       "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19,
-      "content_id": "cand-7abee401bea6a464",
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 28,
+      "content_id": "cand-ec3d8972b18fd613",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 60,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 60/100)",
-        "source": "OpenAI News"
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 53,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 53/100)",
+        "source": "NVIDIA Blog"
       }
     }
   ]
