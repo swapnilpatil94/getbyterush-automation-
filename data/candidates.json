@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:34:09.495350+00:00",
+  "generated_at": "2026-12-07T18:01:54.726283+00:00",
   "count": 80,
   "stories": [
     {
@@ -8,23 +8,11 @@
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 6,
       "impact_score": 0,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 12
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "published": "Fri, 04 Dec 2026 16:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 11,
-      "impact_score": 5,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 21
+      "pre_filter_score": 11
     },
     {
       "source": "NVIDIA Blog",
@@ -600,6 +588,18 @@
       "relevance_score": 14,
       "impact_score": 6,
       "story_type": "TECH_NEWS",
+      "pre_filter_score": 20
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "freshness_score": 0,
+      "relevance_score": 15,
+      "impact_score": 5,
+      "story_type": "MODEL_UPDATE",
       "pre_filter_score": 20
     },
     {
