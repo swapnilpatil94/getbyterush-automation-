@@ -2,26 +2,26 @@
   "date": "2026-12-08",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
-      "url": "https://openai.com/index/openai-anthropic-safety-evaluation",
-      "description": "OpenAI and Anthropic share findings from a first-of-its-kind joint safety evaluation, testing each other’s models for misalignment, instruction following, hallucinations, jailbreaking, and more—highlighting progress, challenges, and the value of cross-lab collaboration.",
-      "published": "Wed, 27 Aug 2025 10:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 6,
-      "story_type": "BUSINESS",
-      "pre_filter_score": 22,
-      "content_id": "cand-3daa4866a75b85af",
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "description": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets [&#8230;]",
+      "published": "Tue, 01 Dec 2026 10:00:52 +0000",
+      "freshness_score": 8,
+      "relevance_score": 15,
+      "impact_score": 5,
+      "story_type": "PRODUCT_UPDATE",
+      "pre_filter_score": 28,
+      "content_id": "cand-efda3d38cb841be0",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 59,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
-        "source": "OpenAI News"
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 51,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 51/100)",
+        "source": "NVIDIA Blog"
       }
     }
   ]
