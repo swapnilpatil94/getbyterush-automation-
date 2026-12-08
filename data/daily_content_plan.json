@@ -47,6 +47,21 @@
       "render_status": "PENDING",
       "telegram_status": "PENDING",
       "publish_status": "PENDING"
+    },
+    {
+      "rank": 4,
+      "slot": "night",
+      "content_id": "cand-240a1c2a60cb1f7b",
+      "topic": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "category": "LAST_24H",
+      "score": 68,
+      "reason": "LAST_24H — SURPRISING, USEFUL, PROVABLE (score 68/100)",
+      "source": "NVIDIA Blog",
+      "source_url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "editorial_status": "FAILED",
+      "render_status": "PENDING",
+      "telegram_status": "PENDING",
+      "publish_status": "PENDING"
     }
   ],
   "slots": {
@@ -72,7 +87,12 @@
       "status": "SELECTED",
       "content_id": "cand-d81bc6fa6f7b0682",
       "label": "High-attention window"
+    },
+    "night": {
+      "status": "SELECTED",
+      "content_id": "cand-240a1c2a60cb1f7b",
+      "label": "Maximum push"
     }
   },
-  "selected_count": 3
+  "selected_count": 4
 }
