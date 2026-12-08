@@ -1,30 +1,90 @@
 {
-  "generated_at": "2026-12-08T09:15:44.824988+00:00",
+  "generated_at": "2026-12-08T22:53:53.954167+00:00",
   "count": 80,
   "stories": [
+    {
+      "source": "OpenAI News",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "freshness_score": 10,
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "SECURITY",
+      "pre_filter_score": 29
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "freshness_score": 10,
+      "relevance_score": 8,
+      "impact_score": 3,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 21
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "freshness_score": 10,
+      "relevance_score": 6,
+      "impact_score": 0,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 16
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
+      "published": "Tue, 08 Dec 2026 16:12:03 +0000",
+      "freshness_score": 9,
+      "relevance_score": 17,
+      "impact_score": 2,
+      "story_type": "RESEARCH",
+      "pre_filter_score": 28
+    },
     {
       "source": "NVIDIA Blog",
       "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
       "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
       "published": "Mon, 07 Dec 2026 23:05:46 +0000",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 14,
       "impact_score": 7,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 30
+      "pre_filter_score": 29
     },
     {
-      "source": "NVIDIA Blog",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
-      "published": "Mon, 07 Dec 2026 22:09:17 +0000",
-      "freshness_score": 9,
-      "relevance_score": 9,
+      "source": "OpenAI News",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
+      "freshness_score": 8,
+      "relevance_score": 14,
+      "impact_score": 0,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 22
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "freshness_score": 8,
+      "relevance_score": 11,
       "impact_score": 2,
-      "story_type": "RESEARCH",
-      "pre_filter_score": 20
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 21
     },
     {
       "source": "Google AI Blog",
@@ -32,23 +92,23 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
       "published": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "freshness_score": 8,
+      "freshness_score": 6,
       "relevance_score": 10,
       "impact_score": 6,
       "story_type": "BUSINESS",
-      "pre_filter_score": 24
+      "pre_filter_score": 22
     },
     {
       "source": "NVIDIA Blog",
-      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
-      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
-      "description": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, [&#8230;]",
-      "published": "Tue, 01 Dec 2026 10:00:05 +0000",
-      "freshness_score": 2,
-      "relevance_score": 13,
-      "impact_score": 8,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 23
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+      "published": "Mon, 07 Dec 2026 22:09:17 +0000",
+      "freshness_score": 6,
+      "relevance_score": 9,
+      "impact_score": 2,
+      "story_type": "RESEARCH",
+      "pre_filter_score": 17
     },
     {
       "source": "OpenAI News",
@@ -699,6 +759,18 @@
       "pre_filter_score": 20
     },
     {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "description": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets [&#8230;]",
+      "published": "Tue, 01 Dec 2026 10:00:52 +0000",
+      "freshness_score": 0,
+      "relevance_score": 15,
+      "impact_score": 5,
+      "story_type": "PRODUCT_UPDATE",
+      "pre_filter_score": 20
+    },
+    {
       "source": "OpenAI News",
       "title": "Using thousands of AI agents to uncover new leads in biological data",
       "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
@@ -728,6 +800,18 @@
       "url": "https://openai.com/index/safetykit",
       "description": "Discover how SafetyKit leverages OpenAI GPT-5 to enhance content moderation, enforce compliance, and outpace legacy safety systems with greater accuracy .",
       "published": "Tue, 09 Sep 2025 10:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 16,
+      "impact_score": 4,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 20
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "description": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and [&#8230;]",
+      "published": "Tue, 01 Dec 2026 10:00:47 +0000",
       "freshness_score": 0,
       "relevance_score": 16,
       "impact_score": 4,
@@ -876,90 +960,6 @@
       "relevance_score": 16,
       "impact_score": 3,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Introducing EVMbench",
-      "url": "https://openai.com/index/introducing-evmbench",
-      "description": "OpenAI and Paradigm introduce EVMbench, a benchmark evaluating AI agents’ ability to detect, patch, and exploit high-severity smart contract vulnerabilities.",
-      "published": "Wed, 18 Feb 2026 00:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 3,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Genmab launches “AI Everywhere”",
-      "url": "https://openai.com/index/genmab",
-      "description": "Genmab embraces ChatGPT Enterprise, supported by OpenAI’s commitment to security and privacy",
-      "published": "Thu, 19 Sep 2024 04:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Surging developer productivity with custom GPTs",
-      "url": "https://openai.com/index/paf",
-      "description": "Paf adopted ChatGPT Enterprise across its entire company, with engineers using custom GPTs on a daily basis to speed up routine development tasks. Paf also integrated ChatGPT Enterprise into the grit:lab coding academy (gritlab.ax), training the next generation of software developers using an AI-augmented, systems-architecture mindset from day one. In addition to the wide range of use cases for developers and grit:lab students, 70% of Paf employees actively use ChatGPT Enterprise, spanning business teams like finance, HR, marketing, and customer support.",
-      "published": "Tue, 18 Jun 2024 08:45:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Legora is building the agentic operating system for legal work",
-      "url": "https://openai.com/index/legora",
-      "description": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-      "published": "Wed, 28 Oct 2026 09:30:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "How Localiza reorganized work around generative AI",
-      "url": "https://openai.com/index/localiza-generative-ai",
-      "description": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
-      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Amp puts AI agents to work beyond code with OpenAI models",
-      "url": "https://openai.com/index/amp-beyond-coding",
-      "description": "See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.",
-      "published": "Wed, 14 Oct 2026 12:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Advancing computer use with Ironclad",
-      "url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-      "description": "Learn how OpenAI and Ironclad are training and evaluating AI agents on complex contracting workflows to advance computer use for professional work.",
-      "published": "Tue, 06 Oct 2026 10:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 2,
-      "story_type": "AI_AGENTS",
       "pre_filter_score": 19
     }
   ]
