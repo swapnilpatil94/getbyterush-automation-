@@ -1,30 +1,42 @@
 {
-  "generated_at": "2026-12-07T18:01:54.726283+00:00",
+  "generated_at": "2026-12-08T09:15:44.824988+00:00",
   "count": 80,
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 6,
-      "impact_score": 0,
+      "source": "NVIDIA Blog",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
+      "published": "Mon, 07 Dec 2026 23:05:46 +0000",
+      "freshness_score": 9,
+      "relevance_score": 14,
+      "impact_score": 7,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 11
+      "pre_filter_score": 30
     },
     {
       "source": "NVIDIA Blog",
-      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
-      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
-      "description": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has [&#8230;]",
-      "published": "Tue, 01 Dec 2026 10:00:02 +0000",
-      "freshness_score": 2,
-      "relevance_score": 12,
-      "impact_score": 9,
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
+      "published": "Mon, 07 Dec 2026 22:09:17 +0000",
+      "freshness_score": 9,
+      "relevance_score": 9,
+      "impact_score": 2,
       "story_type": "RESEARCH",
-      "pre_filter_score": 23
+      "pre_filter_score": 20
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "published": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "freshness_score": 8,
+      "relevance_score": 10,
+      "impact_score": 6,
+      "story_type": "BUSINESS",
+      "pre_filter_score": 24
     },
     {
       "source": "NVIDIA Blog",
@@ -568,18 +580,6 @@
     },
     {
       "source": "OpenAI News",
-      "title": "STORM-0817: Iran-linked malware and scraping activity",
-      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
-      "description": "OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social platforms, and translate tooling.",
-      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 14,
-      "impact_score": 6,
-      "story_type": "SECURITY",
-      "pre_filter_score": 20
-    },
-    {
-      "source": "OpenAI News",
       "title": "Bet Bot: Gambling spam network",
       "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-bet-bot",
       "description": "OpenAI banned accounts that accessed its models through an Israel-based startup to generate conversations and send links to gambling sites on X.",
@@ -588,6 +588,18 @@
       "relevance_score": 14,
       "impact_score": 6,
       "story_type": "TECH_NEWS",
+      "pre_filter_score": 20
+    },
+    {
+      "source": "OpenAI News",
+      "title": "STORM-0817: Iran-linked malware and scraping activity",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-storm-0817",
+      "description": "OpenAI banned Iran-linked STORM-0817 accounts using AI to debug Android malware, scrape social platforms, and translate tooling.",
+      "published": "Tue, 01 Oct 2024 00:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 14,
+      "impact_score": 6,
+      "story_type": "SECURITY",
       "pre_filter_score": 20
     },
     {
@@ -948,18 +960,6 @@
       "relevance_score": 17,
       "impact_score": 2,
       "story_type": "AI_AGENTS",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "The builder’s guide to GPT‑5.6",
-      "url": "https://openai.com/index/builders-guide-to-gpt-5-6",
-      "description": "Learn how startups use GPT-5.6 to build faster, more cost-efficient AI agents with smarter model selection and new Responses API capabilities.",
-      "published": "Thu, 13 Aug 2026 11:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
       "pre_filter_score": 19
     }
   ]
