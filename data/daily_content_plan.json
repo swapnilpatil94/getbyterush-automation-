@@ -1,48 +1,18 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-7abee401bea6a464",
-      "topic": "The builder’s guide to GPT‑5.6",
+      "content_id": "cand-3daa4866a75b85af",
+      "topic": "OpenAI and Anthropic share findings from a joint safety evaluation",
       "category": "EVERGREEN_VALUE",
-      "score": 60,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 60/100)",
+      "score": 59,
+      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/builders-guide-to-gpt-5-6",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "afternoon",
-      "content_id": "cand-ec3d8972b18fd613",
-      "topic": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "category": "LAST_24H",
-      "score": 53,
-      "reason": "LAST_24H — SURPRISING, PROVABLE (score 53/100)",
-      "source": "NVIDIA Blog",
-      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 3,
-      "slot": "night",
-      "content_id": "cand-af60250adb38b2d6",
-      "topic": "CUDA at 20: How the Platform Transformed Scientific Computing",
-      "category": "DATA_RESEARCH",
-      "score": 60,
-      "reason": "DATA_RESEARCH — SURPRISING, USEFUL, PROVABLE (score 60/100)",
-      "source": "NVIDIA Blog",
-      "source_url": "https://blogs.nvidia.com/blog/20-years-cuda/",
+      "source_url": "https://openai.com/index/openai-anthropic-safety-evaluation",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -52,35 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-7abee401bea6a464",
+      "content_id": "cand-3daa4866a75b85af",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "SELECTED",
-      "content_id": "cand-ec3d8972b18fd613",
-      "label": "Freshness"
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-af60250adb38b2d6",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 3
+  "selected_count": 1
 }

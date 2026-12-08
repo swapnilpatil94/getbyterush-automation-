@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "CUDA at 20: How the Platform Transformed Scientific Computing",
-      "url": "https://blogs.nvidia.com/blog/20-years-cuda/",
-      "description": "This week at SC26, NVIDIA is marking two decades of CUDA by honoring the researchers, developers and engineers who helped make GPU computing a foundation for modern science and AI. CUDA’s 20th anniversary presents an occasion to reflect across computing eras, from the people who wrote the very first CUDA programs to the AI developers [&#8230;]",
-      "published": "Mon, 16 Nov 2026 16:00:11 +0000",
+      "source": "OpenAI News",
+      "title": "OpenAI and Anthropic share findings from a joint safety evaluation",
+      "url": "https://openai.com/index/openai-anthropic-safety-evaluation",
+      "description": "OpenAI and Anthropic share findings from a first-of-its-kind joint safety evaluation, testing each other’s models for misalignment, instruction following, hallucinations, jailbreaking, and more—highlighting progress, challenges, and the value of cross-lab collaboration.",
+      "published": "Wed, 27 Aug 2025 10:00:00 GMT",
       "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 5,
-      "story_type": "RESEARCH",
+      "relevance_score": 16,
+      "impact_score": 6,
+      "story_type": "BUSINESS",
       "pre_filter_score": 22,
-      "content_id": "cand-af60250adb38b2d6",
+      "content_id": "cand-3daa4866a75b85af",
       "selection_meta": {
-        "rank": 3,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
-        "category": "DATA_RESEARCH",
-        "quality_score": 60,
-        "why_selected": "DATA_RESEARCH — SURPRISING, USEFUL, PROVABLE (score 60/100)",
-        "source": "NVIDIA Blog"
+        "slot": "morning",
+        "slot_label": "Morning discovery",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 59,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
+        "source": "OpenAI News"
       }
     }
   ]
