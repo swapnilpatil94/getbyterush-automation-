@@ -2,26 +2,26 @@
   "date": "2026-12-09",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
-      "published": "Tue, 08 Dec 2026 16:12:03 +0000",
-      "freshness_score": 9,
-      "relevance_score": 17,
-      "impact_score": 2,
-      "story_type": "RESEARCH",
-      "pre_filter_score": 28,
-      "content_id": "cand-4e630b8aa59f23d3",
+      "source": "OpenAI News",
+      "title": "SafetyKit scales risk agents with OpenAI’s most capable models",
+      "url": "https://openai.com/index/safetykit",
+      "description": "Discover how SafetyKit leverages OpenAI GPT-5 to enhance content moderation, enforce compliance, and outpace legacy safety systems with greater accuracy .",
+      "published": "Tue, 09 Sep 2025 10:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 16,
+      "impact_score": 4,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 20,
+      "content_id": "cand-0bf456e37e3bf6a2",
       "selection_meta": {
-        "rank": 3,
+        "rank": 4,
         "total": null,
-        "slot": "afternoon",
-        "slot_label": "Freshness",
-        "category": "LAST_24H",
-        "quality_score": 60,
-        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 60/100)",
-        "source": "NVIDIA Blog"
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 59,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
+        "source": "OpenAI News"
       }
     }
   ]
