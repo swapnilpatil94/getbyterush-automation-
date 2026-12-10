@@ -1,18 +1,78 @@
 {
-  "generated_at": "2026-12-09T08:53:37.154121+00:00",
+  "generated_at": "2026-12-10T02:02:40.633333+00:00",
   "count": 80,
   "stories": [
+    {
+      "source": "Google AI Blog",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "published": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "freshness_score": 10,
+      "relevance_score": 10,
+      "impact_score": 0,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 20
+    },
+    {
+      "source": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "freshness_score": 9,
+      "relevance_score": 15,
+      "impact_score": 2,
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 26
+    },
+    {
+      "source": "OpenAI News",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "freshness_score": 9,
+      "relevance_score": 10,
+      "impact_score": 4,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 23
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "published": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "freshness_score": 9,
+      "relevance_score": 6,
+      "impact_score": 0,
+      "story_type": "RESEARCH",
+      "pre_filter_score": 15
+    },
+    {
+      "source": "OpenAI News",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "published": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "freshness_score": 8,
+      "relevance_score": 9,
+      "impact_score": 2,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 19
+    },
     {
       "source": "OpenAI News",
       "title": "Scaling a coordinated response to critical vulnerabilities",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
       "published": "Tue, 08 Dec 2026 18:00:00 GMT",
-      "freshness_score": 8,
+      "freshness_score": 6,
       "relevance_score": 12,
       "impact_score": 7,
       "story_type": "SECURITY",
-      "pre_filter_score": 27
+      "pre_filter_score": 25
     },
     {
       "source": "NVIDIA Blog",
@@ -20,59 +80,11 @@
       "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
       "description": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following [&#8230;]",
       "published": "Tue, 08 Dec 2026 16:12:03 +0000",
-      "freshness_score": 8,
+      "freshness_score": 6,
       "relevance_score": 17,
       "impact_score": 2,
       "story_type": "RESEARCH",
-      "pre_filter_score": 27
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "freshness_score": 8,
-      "relevance_score": 8,
-      "impact_score": 3,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
-      "freshness_score": 8,
-      "relevance_score": 6,
-      "impact_score": 0,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 14
-    },
-    {
-      "source": "NVIDIA Blog",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
-      "published": "Mon, 07 Dec 2026 23:05:46 +0000",
-      "freshness_score": 6,
-      "relevance_score": 14,
-      "impact_score": 7,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 27
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "published": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "freshness_score": 6,
-      "relevance_score": 10,
-      "impact_score": 6,
-      "story_type": "BUSINESS",
-      "pre_filter_score": 22
+      "pre_filter_score": 25
     },
     {
       "source": "OpenAI News",
@@ -99,16 +111,64 @@
       "pre_filter_score": 19
     },
     {
+      "source": "Google AI Blog",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "freshness_score": 6,
+      "relevance_score": 8,
+      "impact_score": 3,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 17
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "freshness_score": 6,
+      "relevance_score": 6,
+      "impact_score": 0,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 12
+    },
+    {
+      "source": "NVIDIA Blog",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
+      "published": "Mon, 07 Dec 2026 23:05:46 +0000",
+      "freshness_score": 5,
+      "relevance_score": 14,
+      "impact_score": 7,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 26
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "published": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "freshness_score": 5,
+      "relevance_score": 10,
+      "impact_score": 6,
+      "story_type": "BUSINESS",
+      "pre_filter_score": 21
+    },
+    {
       "source": "NVIDIA Blog",
       "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
       "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "description": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta [&#8230;]",
       "published": "Mon, 07 Dec 2026 22:09:17 +0000",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 9,
       "impact_score": 2,
       "story_type": "RESEARCH",
-      "pre_filter_score": 17
+      "pre_filter_score": 16
     },
     {
       "source": "OpenAI News",
@@ -900,66 +960,6 @@
       "relevance_score": 12,
       "impact_score": 7,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
-      "description": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
-      "published": "Fri, 11 Sep 2026 10:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 12,
-      "impact_score": 7,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Safety and alignment in an era of long-horizon models",
-      "url": "https://openai.com/index/safety-alignment-long-horizon-models",
-      "description": "OpenAI shares lessons from deploying long-running AI models, highlighting new safety risks, observed failures, and improved safeguards through iterative deployment.",
-      "published": "Mon, 20 Jul 2026 10:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 12,
-      "impact_score": 7,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Deep double descent",
-      "url": "https://openai.com/index/deep-double-descent",
-      "description": "We show that the double descent phenomenon occurs in CNNs, ResNets, and transformers: performance first improves, then gets worse, and then improves again with increasing model size, data size, or training time. This effect is often avoided through careful regularization. While this behavior appears to be fairly universal, we don’t yet fully understand why it happens, and view further study of this phenomenon as an important research direction.",
-      "published": "Thu, 05 Dec 2019 08:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 12,
-      "impact_score": 7,
-      "story_type": "RESEARCH",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Third-party cyber evaluations involving OpenAI models",
-      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
-      "description": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
-      "published": "Tue, 04 Aug 2026 19:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Samsung Electronics brings ChatGPT and Codex to employees",
-      "url": "https://openai.com/index/samsung-electronics-chatgpt-codex-deployment",
-      "description": "Samsung Electronics deploys ChatGPT Enterprise and Codex to employees worldwide, marking one of OpenAI’s largest enterprise AI rollouts.",
-      "published": "Sun, 21 Jun 2026 23:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
       "pre_filter_score": 19
     }
   ]
