@@ -3,24 +3,24 @@
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
-      "url": "https://openai.com/index/jalapeno-first-results",
-      "description": "Jalapeño is a custom inference chip from OpenAI that delivers faster, more power-efficient AI inference, with higher throughput and lower latency for modern models.",
-      "published": "Tue, 25 Aug 2026 07:00:00 GMT",
-      "freshness_score": 0,
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
+      "freshness_score": 9,
       "relevance_score": 15,
-      "impact_score": 5,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 20,
-      "content_id": "cand-ae3a86cc1ead7d5f",
+      "impact_score": 2,
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 26,
+      "content_id": "cand-a1a9d82eb4d07a3e",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
         "quality_score": 59,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 59/100)",
         "source": "OpenAI News"
       }
     }
