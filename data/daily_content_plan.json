@@ -1,48 +1,18 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-ae3a86cc1ead7d5f",
-      "topic": "Jalapeño’s first results show industry-leading speed and efficiency in AI inference",
+      "content_id": "cand-c6c5f0ac5a2d9e49",
+      "topic": "Warp’s big bet on building open source with GPT-5.5",
       "category": "EVERGREEN_VALUE",
-      "score": 59,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
+      "score": 58,
+      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 58/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/jalapeno-first-results",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "afternoon",
-      "content_id": "cand-a1a9d82eb4d07a3e",
-      "topic": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "category": "LAST_24H",
-      "score": 59,
-      "reason": "LAST_24H — SURPRISING, PROVABLE (score 59/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 3,
-      "slot": "night",
-      "content_id": "cand-383af3cb8a88f863",
-      "topic": "The full stack behind abundant intelligence",
-      "category": "EVERGREEN_VALUE",
-      "score": 59,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/the-full-stack-behind-abundant-intelligence",
+      "source_url": "https://openai.com/index/warp",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -52,35 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-ae3a86cc1ead7d5f",
+      "content_id": "cand-c6c5f0ac5a2d9e49",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "SELECTED",
-      "content_id": "cand-a1a9d82eb4d07a3e",
-      "label": "Freshness"
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-383af3cb8a88f863",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 3
+  "selected_count": 1
 }
