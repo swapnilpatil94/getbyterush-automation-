@@ -24,6 +24,14 @@
       "status": "SELECTED",
       "content_id": "cand-c6c5f0ac5a2d9e49",
       "label": "Morning discovery"
+    },
+    "midmorning": {
+      "status": "NO_QUALITY_POST",
+      "label": "Curiosity + saves",
+      "categories": [
+        "EXPERIMENT",
+        "PRODUCT_TOOL"
+      ]
     }
   },
   "selected_count": 1
