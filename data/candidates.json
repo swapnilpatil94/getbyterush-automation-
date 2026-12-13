@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:01:29.379398+00:00",
+  "generated_at": "2026-12-13T03:39:43.015140+00:00",
   "count": 80,
   "stories": [
     {
@@ -8,11 +8,11 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "published": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "freshness_score": 8,
+      "freshness_score": 6,
       "relevance_score": 4,
       "impact_score": 0,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 12
+      "pre_filter_score": 10
     },
     {
       "source": "NVIDIA Blog",
@@ -20,11 +20,11 @@
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
       "published": "Thu, 10 Dec 2026 17:00:35 +0000",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 18,
       "impact_score": 4,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 28
+      "pre_filter_score": 27
     },
     {
       "source": "OpenAI News",
@@ -32,11 +32,11 @@
       "url": "https://openai.com/policies/au-privacy-information",
       "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "published": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 10,
       "impact_score": 3,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 19
+      "pre_filter_score": 18
     },
     {
       "source": "OpenAI News",
@@ -44,11 +44,11 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "published": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 4,
       "impact_score": 3,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 13
+      "pre_filter_score": 12
     },
     {
       "source": "OpenAI News",
@@ -56,11 +56,11 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 5,
       "impact_score": 2,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 13
+      "pre_filter_score": 12
     },
     {
       "source": "OpenAI News",
@@ -68,11 +68,11 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "published": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 5,
       "impact_score": 2,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 13
+      "pre_filter_score": 12
     },
     {
       "source": "Google AI Blog",
@@ -80,11 +80,11 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "freshness_score": 6,
+      "freshness_score": 5,
       "relevance_score": 6,
       "impact_score": 0,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 12
+      "pre_filter_score": 11
     },
     {
       "source": "Google AI Blog",
@@ -92,82 +92,10 @@
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "description": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "published": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "freshness_score": 6,
-      "relevance_score": 6,
-      "impact_score": 0,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 12
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
-      "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "freshness_score": 6,
-      "relevance_score": 4,
-      "impact_score": 0,
-      "story_type": "PRODUCT_UPDATE",
-      "pre_filter_score": 10
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
-      "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "freshness_score": 6,
-      "relevance_score": 4,
-      "impact_score": 0,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 10
-    },
-    {
-      "source": "OpenAI News",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 15,
-      "impact_score": 2,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 22
-    },
-    {
-      "source": "OpenAI News",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "published": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 10,
-      "impact_score": 4,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "published": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "freshness_score": 5,
-      "relevance_score": 10,
-      "impact_score": 0,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 15
-    },
-    {
-      "source": "Google AI Blog",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "published": "Wed, 09 Dec 2026 17:00:00 +0000",
       "freshness_score": 5,
       "relevance_score": 6,
       "impact_score": 0,
-      "story_type": "RESEARCH",
+      "story_type": "TECH_NEWS",
       "pre_filter_score": 11
     },
     {
@@ -181,6 +109,30 @@
       "impact_score": 0,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 11
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "freshness_score": 5,
+      "relevance_score": 4,
+      "impact_score": 0,
+      "story_type": "PRODUCT_UPDATE",
+      "pre_filter_score": 9
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "published": "Thu, 10 Dec 2026 17:00:00 +0000",
+      "freshness_score": 5,
+      "relevance_score": 4,
+      "impact_score": 0,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 9
     },
     {
       "source": "OpenAI News",
@@ -959,6 +911,54 @@
       "freshness_score": 0,
       "relevance_score": 11,
       "impact_score": 8,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Romance-baiting scam: AI-assisted pig butchering workflows",
+      "url": "https://openai.com/index/disrupting-malicious-uses-of-ai-romance-baiting-scam",
+      "description": "OpenAI banned accounts that appeared to originate in Cambodia and used AI to translate and generate romance, investment scam conversations.",
+      "published": "Sat, 01 Feb 2025 00:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 11,
+      "impact_score": 8,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
+      "published": "Wed, 18 Nov 2026 06:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users",
+      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-one",
+      "description": "Learn how OpenAI evolved Habitat from a Python library into a globally distributed storage platform serving 1 billion ChatGPT users and 22M requests per second.",
+      "published": "Fri, 11 Sep 2026 10:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Safety and alignment in an era of long-horizon models",
+      "url": "https://openai.com/index/safety-alignment-long-horizon-models",
+      "description": "OpenAI shares lessons from deploying long-running AI models, highlighting new safety risks, observed failures, and improved safeguards through iterative deployment.",
+      "published": "Mon, 20 Jul 2026 10:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 12,
+      "impact_score": 7,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 19
     }

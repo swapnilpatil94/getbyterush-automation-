@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:01:29.105973+00:00",
+  "generated_at": "2026-12-13T03:39:42.805868+00:00",
   "count": 1495,
   "stories": [
     {
@@ -8,7 +8,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "Google AI Blog",
@@ -16,7 +16,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
       "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "Google AI Blog",
@@ -24,7 +24,7 @@
       "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
       "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
       "published": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "Google AI Blog",
@@ -32,7 +32,7 @@
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "description": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
       "published": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "Google AI Blog",
@@ -40,7 +40,7 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
       "published": "Wed, 09 Dec 2026 22:30:00 +0000",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "Google AI Blog",
@@ -48,7 +48,7 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
       "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
       "published": "Wed, 09 Dec 2026 17:00:00 +0000",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "Google AI Blog",
@@ -168,7 +168,7 @@
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "published": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "freshness_score": 8
+      "freshness_score": 6
     },
     {
       "source": "OpenAI News",
@@ -176,7 +176,7 @@
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "OpenAI News",
@@ -184,7 +184,7 @@
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "description": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "published": "Thu, 10 Dec 2026 15:00:00 GMT",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "OpenAI News",
@@ -192,7 +192,7 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "description": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "published": "Thu, 10 Dec 2026 14:00:00 GMT",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "OpenAI News",
@@ -200,7 +200,7 @@
       "url": "https://openai.com/policies/au-privacy-information",
       "description": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "published": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "OpenAI News",
@@ -216,7 +216,7 @@
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
       "published": "Wed, 09 Dec 2026 18:00:00 GMT",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "OpenAI News",
@@ -224,7 +224,7 @@
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "description": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "published": "Wed, 09 Dec 2026 16:00:00 GMT",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "OpenAI News",
@@ -11824,7 +11824,7 @@
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
       "published": "Thu, 10 Dec 2026 17:00:35 +0000",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "NVIDIA Blog",
