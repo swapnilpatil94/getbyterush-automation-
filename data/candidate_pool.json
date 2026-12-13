@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T14:46:17.533811+00:00",
+  "updated_at": "2026-12-13T20:42:30.655516+00:00",
   "candidates": [
     {
       "content_id": "cand-c7739c51c19be143",
@@ -6590,7 +6590,50 @@
         "story_type": "MODEL_UPDATE",
         "pre_filter_score": 13
       }
+    },
+    {
+      "content_id": "cand-5920d9f979833f17",
+      "topic": "How Localiza reorganized work around generative AI",
+      "title": "How Localiza reorganized work around generative AI",
+      "summary": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
+      "content_type": "EVERGREEN_VALUE",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/localiza-generative-ai",
+      "published_at": "Fri, 16 Oct 2026 00:00:00 GMT",
+      "discovered_at": "2026-12-13T20:42:30.655467+00:00",
+      "evidence_available": true,
+      "evergreen": true,
+      "timeliness": 3,
+      "novelty": 0,
+      "visual_potential": 3,
+      "curiosity_score": 4,
+      "save_score": 7,
+      "share_score": 4,
+      "information_value": 15,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 57,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "How Localiza reorganized work around generative AI",
+        "url": "https://openai.com/index/localiza-generative-ai",
+        "description": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
+        "published": "Fri, 16 Oct 2026 00:00:00 GMT",
+        "freshness_score": 0,
+        "relevance_score": 17,
+        "impact_score": 2,
+        "story_type": "MODEL_UPDATE",
+        "pre_filter_score": 19
+      }
     }
   ],
-  "count": 152
+  "count": 153
 }
