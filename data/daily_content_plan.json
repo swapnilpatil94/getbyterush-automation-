@@ -17,6 +17,21 @@
       "render_status": "PENDING",
       "telegram_status": "PENDING",
       "publish_status": "PENDING"
+    },
+    {
+      "rank": 2,
+      "slot": "night",
+      "content_id": "cand-5efa1688fa3fa7ab",
+      "topic": "Is insurance the answer?",
+      "category": "LAST_24H",
+      "score": 65,
+      "reason": "LAST_24H — HIGHLY_CURIOUS, PROVABLE (score 65/100)",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/is-insurance-the-answer",
+      "editorial_status": "FAILED",
+      "render_status": "PENDING",
+      "telegram_status": "PENDING",
+      "publish_status": "PENDING"
     }
   ],
   "slots": {
@@ -47,7 +62,12 @@
         "CURIOSITY",
         "INTERNET_HUMAN_TECH_BEHAVIOR"
       ]
+    },
+    "night": {
+      "status": "SELECTED",
+      "content_id": "cand-5efa1688fa3fa7ab",
+      "label": "Maximum push"
     }
   },
-  "selected_count": 1
+  "selected_count": 2
 }
