@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "How Localiza reorganized work around generative AI",
-      "url": "https://openai.com/index/localiza-generative-ai",
-      "description": "See how Localiza uses ChatGPT Enterprise, the OpenAI API, Codex, and 60+ specialized agents to reorganize work and build AI-native mobility experiences.",
-      "published": "Fri, 16 Oct 2026 00:00:00 GMT",
+      "title": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+      "url": "https://openai.com/index/response-to-nyt-data-demands",
+      "description": "OpenAI is fighting a court order at the demands of The New York Times and plaintiffs, which involves retention of consumer ChatGPT and API user data indefinitely. Learn how we’re working to uphold user privacy, address legal requirements, and stay true to our data protection commitments.",
+      "published": "Thu, 05 Jun 2025 16:30:00 GMT",
       "freshness_score": 0,
-      "relevance_score": 17,
-      "impact_score": 2,
+      "relevance_score": 15,
+      "impact_score": 8,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19,
-      "content_id": "cand-5920d9f979833f17",
+      "pre_filter_score": 23,
+      "content_id": "cand-1ade5660de22d90e",
       "selection_meta": {
-        "rank": 2,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
+        "slot": "morning",
+        "slot_label": "Morning discovery",
         "category": "EVERGREEN_VALUE",
-        "quality_score": 57,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 57/100)",
+        "quality_score": 56,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
         "source": "OpenAI News"
       }
     }

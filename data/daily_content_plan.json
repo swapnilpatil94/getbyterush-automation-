@@ -1,33 +1,18 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-4f0314e86eadd381",
-      "topic": "Advancing computer use with Ironclad",
+      "content_id": "cand-1ade5660de22d90e",
+      "topic": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
       "category": "EVERGREEN_VALUE",
-      "score": 57,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 57/100)",
+      "score": 56,
+      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/advancing-computer-use-with-ironclad",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "night",
-      "content_id": "cand-5920d9f979833f17",
-      "topic": "How Localiza reorganized work around generative AI",
-      "category": "EVERGREEN_VALUE",
-      "score": 57,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 57/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/localiza-generative-ai",
+      "source_url": "https://openai.com/index/response-to-nyt-data-demands",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -37,37 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-4f0314e86eadd381",
+      "content_id": "cand-1ade5660de22d90e",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "NO_QUALITY_POST",
-      "label": "Freshness",
-      "categories": [
-        "LAST_24H"
-      ]
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-5920d9f979833f17",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 2
+  "selected_count": 1
 }
