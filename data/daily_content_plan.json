@@ -32,6 +32,21 @@
       "render_status": "PENDING",
       "telegram_status": "PENDING",
       "publish_status": "PENDING"
+    },
+    {
+      "rank": 3,
+      "slot": "night",
+      "content_id": "cand-da5190f02a2adc7f",
+      "topic": "Dynamic Weird Machine Programming",
+      "category": "LAST_24H",
+      "score": 61,
+      "reason": "LAST_24H — SURPRISING, PROVABLE (score 61/100)",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "editorial_status": "FAILED",
+      "render_status": "PENDING",
+      "telegram_status": "PENDING",
+      "publish_status": "PENDING"
     }
   ],
   "slots": {
@@ -60,7 +75,12 @@
         "CURIOSITY",
         "INTERNET_HUMAN_TECH_BEHAVIOR"
       ]
+    },
+    "night": {
+      "status": "SELECTED",
+      "content_id": "cand-da5190f02a2adc7f",
+      "label": "Maximum push"
     }
   },
-  "selected_count": 2
+  "selected_count": 3
 }
