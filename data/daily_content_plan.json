@@ -1,33 +1,18 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-1ade5660de22d90e",
-      "topic": "How we’re responding to The New York Times’ data demands in order to protect user privacy",
+      "content_id": "cand-282c6641ce9776a2",
+      "topic": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
       "category": "EVERGREEN_VALUE",
       "score": 56,
       "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
       "source": "OpenAI News",
-      "source_url": "https://openai.com/index/response-to-nyt-data-demands",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "night",
-      "content_id": "cand-5efa1688fa3fa7ab",
-      "topic": "Is insurance the answer?",
-      "category": "LAST_24H",
-      "score": 65,
-      "reason": "LAST_24H — HIGHLY_CURIOUS, PROVABLE (score 65/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/is-insurance-the-answer",
+      "source_url": "https://openai.com/index/trustbank",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -37,37 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-1ade5660de22d90e",
+      "content_id": "cand-282c6641ce9776a2",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "NO_QUALITY_POST",
-      "label": "Freshness",
-      "categories": [
-        "LAST_24H"
-      ]
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-5efa1688fa3fa7ab",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 2
+  "selected_count": 1
 }

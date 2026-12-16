@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
-      "freshness_score": 8,
-      "relevance_score": 15,
-      "impact_score": 6,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 29,
-      "content_id": "cand-5efa1688fa3fa7ab",
+      "title": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
+      "url": "https://openai.com/index/trustbank",
+      "description": "TRUSTBANK partnered with Recursive to build Choice AI using OpenAI models, enabling personalized conversational recommendations that simplify Furusato Nozei gift discovery.",
+      "published": "Tue, 27 Jan 2026 00:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 18,
+      "impact_score": 3,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 21,
+      "content_id": "cand-282c6641ce9776a2",
       "selection_meta": {
-        "rank": 2,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
-        "category": "LAST_24H",
-        "quality_score": 65,
-        "why_selected": "LAST_24H — HIGHLY_CURIOUS, PROVABLE (score 65/100)",
+        "slot": "morning",
+        "slot_label": "Morning discovery",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 56,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
         "source": "OpenAI News"
       }
     }
