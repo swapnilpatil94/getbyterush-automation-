@@ -1,48 +1,18 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mode": "slotted",
   "quality_floor": 50,
   "posts": [
     {
       "rank": 1,
       "slot": "morning",
-      "content_id": "cand-282c6641ce9776a2",
-      "topic": "TRUSTBANK uses AI agents to personalize Furusato Nozei gifts",
+      "content_id": "cand-9a3b02551738748a",
+      "topic": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
       "category": "EVERGREEN_VALUE",
-      "score": 56,
-      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/trustbank",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 2,
-      "slot": "afternoon",
-      "content_id": "cand-2ac754dd2b93f774",
-      "topic": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "category": "LAST_24H",
-      "score": 61,
-      "reason": "LAST_24H — SURPRISING, PROVABLE (score 61/100)",
+      "score": 59,
+      "reason": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 59/100)",
       "source": "NVIDIA Blog",
-      "source_url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "editorial_status": "FAILED",
-      "render_status": "PENDING",
-      "telegram_status": "PENDING",
-      "publish_status": "PENDING"
-    },
-    {
-      "rank": 3,
-      "slot": "night",
-      "content_id": "cand-da5190f02a2adc7f",
-      "topic": "Dynamic Weird Machine Programming",
-      "category": "LAST_24H",
-      "score": 61,
-      "reason": "LAST_24H — SURPRISING, PROVABLE (score 61/100)",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source_url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "editorial_status": "FAILED",
       "render_status": "PENDING",
       "telegram_status": "PENDING",
@@ -52,35 +22,9 @@
   "slots": {
     "morning": {
       "status": "SELECTED",
-      "content_id": "cand-282c6641ce9776a2",
+      "content_id": "cand-9a3b02551738748a",
       "label": "Morning discovery"
-    },
-    "midmorning": {
-      "status": "NO_QUALITY_POST",
-      "label": "Curiosity + saves",
-      "categories": [
-        "EXPERIMENT",
-        "PRODUCT_TOOL"
-      ]
-    },
-    "afternoon": {
-      "status": "SELECTED",
-      "content_id": "cand-2ac754dd2b93f774",
-      "label": "Freshness"
-    },
-    "evening": {
-      "status": "NO_QUALITY_POST",
-      "label": "High-attention window",
-      "categories": [
-        "CURIOSITY",
-        "INTERNET_HUMAN_TECH_BEHAVIOR"
-      ]
-    },
-    "night": {
-      "status": "SELECTED",
-      "content_id": "cand-da5190f02a2adc7f",
-      "label": "Maximum push"
     }
   },
-  "selected_count": 3
+  "selected_count": 1
 }
