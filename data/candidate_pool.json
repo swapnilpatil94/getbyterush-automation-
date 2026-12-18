@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:50:24.295478+00:00",
+  "updated_at": "2026-12-18T14:46:28.130210+00:00",
   "candidates": [
     {
       "content_id": "cand-a3e8a20d23028bf3",
@@ -4160,7 +4160,7 @@
         "website_demo_possible": false,
         "visual_demo_possible": true
       },
-      "status": "POOLED",
+      "status": "EDITORIAL_REJECTED",
       "score": 56,
       "raw": {
         "source": "OpenAI News",
@@ -4173,7 +4173,8 @@
         "impact_score": 3,
         "story_type": "MODEL_UPDATE",
         "pre_filter_score": 19
-      }
+      },
+      "rejected_at": "2026-12-18T14:46:28.130162+00:00"
     },
     {
       "content_id": "cand-507ba92a8491354b",
