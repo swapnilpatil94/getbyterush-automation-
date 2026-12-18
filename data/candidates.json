@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T03:29:27.774634+00:00",
+  "generated_at": "2026-12-18T11:50:24.224349+00:00",
   "count": 80,
   "stories": [
     {
@@ -8,11 +8,11 @@
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
       "published": "Thu, 17 Dec 2026 17:00:35 +0000",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 18,
       "impact_score": 4,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 31
+      "pre_filter_score": 30
     },
     {
       "source": "OpenAI News",
@@ -20,11 +20,11 @@
       "url": "https://openai.com/index/global-post-election-report",
       "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "published": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 9,
       "impact_score": 2,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 20
+      "pre_filter_score": 19
     },
     {
       "source": "Google AI Blog",
@@ -32,11 +32,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 4,
       "impact_score": 0,
       "story_type": "PRODUCT_UPDATE",
-      "pre_filter_score": 13
+      "pre_filter_score": 12
     },
     {
       "source": "Google AI Blog",
@@ -44,11 +44,11 @@
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 4,
       "impact_score": 0,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 13
+      "pre_filter_score": 12
     },
     {
       "source": "OpenAI News",
@@ -85,30 +85,6 @@
       "impact_score": 8,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 28
-    },
-    {
-      "source": "OpenAI News",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "published": "Tue, 15 Dec 2026 06:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 11,
-      "impact_score": 4,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 20
-    },
-    {
-      "source": "OpenAI News",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 7,
-      "impact_score": 6,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 18
     },
     {
       "source": "Google AI Blog",
@@ -959,6 +935,30 @@
       "freshness_score": 0,
       "relevance_score": 11,
       "impact_score": 8,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "SECURITY",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
+      "published": "Wed, 18 Nov 2026 06:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 12,
+      "impact_score": 7,
       "story_type": "TECH_NEWS",
       "pre_filter_score": 19
     }
