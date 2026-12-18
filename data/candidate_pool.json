@@ -1,50 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T01:46:08.047135+00:00",
+  "updated_at": "2026-12-18T03:29:27.868931+00:00",
   "candidates": [
-    {
-      "content_id": "cand-ca834e314e43cbe7",
-      "topic": "Qodo builds context into AI code review with Codex",
-      "title": "Qodo builds context into AI code review with Codex",
-      "summary": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-      "content_type": "EVERGREEN_VALUE",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/qodo-codex-plugin",
-      "published_at": "Mon, 02 Nov 2026 00:00:00 GMT",
-      "discovered_at": "2026-11-03T00:15:39.130573+00:00",
-      "evidence_available": true,
-      "evergreen": true,
-      "timeliness": 3,
-      "novelty": 0,
-      "visual_potential": 3,
-      "curiosity_score": 0,
-      "save_score": 7,
-      "share_score": 3,
-      "information_value": 6,
-      "credibility": 5,
-      "experiment_possible": false,
-      "reel_readiness": {
-        "screen_recording_possible": false,
-        "product_demo_possible": false,
-        "mobile_demo_possible": false,
-        "website_demo_possible": false,
-        "visual_demo_possible": false
-      },
-      "status": "POOLED",
-      "score": 36,
-      "raw": {
-        "source": "OpenAI News",
-        "title": "Qodo builds context into AI code review with Codex",
-        "url": "https://openai.com/index/qodo-codex-plugin",
-        "description": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request.",
-        "published": "Mon, 02 Nov 2026 00:00:00 GMT",
-        "freshness_score": 6,
-        "relevance_score": 6,
-        "impact_score": 0,
-        "story_type": "TECH_NEWS",
-        "pre_filter_score": 12
-      }
-    },
     {
       "content_id": "cand-a3e8a20d23028bf3",
       "topic": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
@@ -6678,5 +6635,5 @@
       }
     }
   ],
-  "count": 154
+  "count": 153
 }

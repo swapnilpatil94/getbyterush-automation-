@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:40:18.286253+00:00",
+  "generated_at": "2026-12-18T03:29:27.774634+00:00",
   "count": 80,
   "stories": [
     {
@@ -8,11 +8,11 @@
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "description": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through [&#8230;]",
       "published": "Thu, 17 Dec 2026 17:00:35 +0000",
-      "freshness_score": 10,
+      "freshness_score": 9,
       "relevance_score": 18,
       "impact_score": 4,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 32
+      "pre_filter_score": 31
     },
     {
       "source": "OpenAI News",
@@ -20,11 +20,11 @@
       "url": "https://openai.com/index/global-post-election-report",
       "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
       "published": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "freshness_score": 10,
+      "freshness_score": 9,
       "relevance_score": 9,
       "impact_score": 2,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 21
+      "pre_filter_score": 20
     },
     {
       "source": "Google AI Blog",
@@ -32,11 +32,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
       "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "freshness_score": 10,
+      "freshness_score": 9,
       "relevance_score": 4,
       "impact_score": 0,
       "story_type": "PRODUCT_UPDATE",
-      "pre_filter_score": 14
+      "pre_filter_score": 13
     },
     {
       "source": "Google AI Blog",
@@ -44,11 +44,11 @@
       "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
       "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
-      "freshness_score": 10,
+      "freshness_score": 9,
       "relevance_score": 4,
       "impact_score": 0,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 14
+      "pre_filter_score": 13
     },
     {
       "source": "OpenAI News",
@@ -56,18 +56,6 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "published": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "freshness_score": 8,
-      "relevance_score": 9,
-      "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
       "freshness_score": 6,
       "relevance_score": 9,
       "impact_score": 2,
@@ -144,6 +132,18 @@
       "relevance_score": 9,
       "impact_score": 2,
       "story_type": "RESEARCH",
+      "pre_filter_score": 16
+    },
+    {
+      "source": "OpenAI News",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "freshness_score": 5,
+      "relevance_score": 9,
+      "impact_score": 2,
+      "story_type": "MODEL_UPDATE",
       "pre_filter_score": 16
     },
     {
