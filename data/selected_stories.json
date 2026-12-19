@@ -2,26 +2,26 @@
   "date": "2026-12-19",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "OpenAI frontier models and Codex are now available on AWS",
-      "url": "https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws",
-      "description": "OpenAI frontier models and Codex are now generally available on AWS, giving enterprises a new path to build with OpenAI through the AWS environments, controls, and procurement workflows they already use. Customers can get started with OpenAI on AWS and move faster from evaluation to production.",
-      "published": "Mon, 01 Jun 2026 10:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 6,
-      "story_type": "BUSINESS",
-      "pre_filter_score": 22,
-      "content_id": "cand-337f58b6431ead39",
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "freshness_score": 10,
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 29,
+      "content_id": "cand-0fe5ea558256b6d3",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 55,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 55/100)",
-        "source": "OpenAI News"
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 61,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 61/100)",
+        "source": "Google AI Blog"
       }
     }
   ]
