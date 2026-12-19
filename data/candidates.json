@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:24:34.282445+00:00",
+  "generated_at": "2026-12-19T11:18:26.680977+00:00",
   "count": 80,
   "stories": [
     {
@@ -8,23 +8,11 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
       "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "published": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 12,
       "impact_score": 7,
       "story_type": "AI_AGENTS",
-      "pre_filter_score": 28
-    },
-    {
-      "source": "OpenAI News",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "freshness_score": 8,
-      "relevance_score": 11,
-      "impact_score": 2,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 21
+      "pre_filter_score": 27
     },
     {
       "source": "OpenAI News",
@@ -37,18 +25,6 @@
       "impact_score": 2,
       "story_type": "RESEARCH",
       "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "freshness_score": 8,
-      "relevance_score": 8,
-      "impact_score": 0,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 16
     },
     {
       "source": "NVIDIA Blog",
@@ -88,6 +64,18 @@
     },
     {
       "source": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "freshness_score": 6,
+      "relevance_score": 11,
+      "impact_score": 2,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
@@ -109,6 +97,18 @@
       "impact_score": 2,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 17
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "freshness_score": 6,
+      "relevance_score": 8,
+      "impact_score": 0,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 14
     },
     {
       "source": "OpenAI News",
