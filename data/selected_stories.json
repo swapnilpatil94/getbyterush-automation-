@@ -2,26 +2,26 @@
   "date": "2026-12-22",
   "stories": [
     {
-      "source": "Google AI Blog",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "freshness_score": 0,
-      "relevance_score": 15,
-      "impact_score": 5,
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "freshness_score": 8,
+      "relevance_score": 18,
+      "impact_score": 3,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 20,
-      "content_id": "cand-ece14f9ab535c27d",
+      "pre_filter_score": 29,
+      "content_id": "cand-6b59adc4e6beddca",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 55,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 55/100)",
-        "source": "Google AI Blog"
+        "slot": "afternoon",
+        "slot_label": "Freshness",
+        "category": "LAST_24H",
+        "quality_score": 56,
+        "why_selected": "LAST_24H — SURPRISING, PROVABLE (score 56/100)",
+        "source": "OpenAI News"
       }
     }
   ]
