@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T14:46:29.415706+00:00",
+  "updated_at": "2026-12-22T22:40:10.131538+00:00",
   "candidates": [
     {
       "content_id": "cand-2865c849048d9521",
@@ -6505,7 +6505,136 @@
         "story_type": "AI_AGENTS",
         "pre_filter_score": 21
       }
+    },
+    {
+      "content_id": "cand-9dc35ca2b463ee46",
+      "topic": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "content_type": "LAST_24H",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "discovered_at": "2026-12-22T22:40:10.122006+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 5,
+      "novelty": 2,
+      "visual_potential": 3,
+      "curiosity_score": 0,
+      "save_score": 5,
+      "share_score": 3,
+      "information_value": 8,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 45,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+        "freshness_score": 10,
+        "relevance_score": 8,
+        "impact_score": 0,
+        "story_type": "MODEL_UPDATE",
+        "pre_filter_score": 18
+      }
+    },
+    {
+      "content_id": "cand-f7c1e66d21aa7776",
+      "topic": "An update on OpenAI’s approach to safety cases",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "content_type": "LAST_24H",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "discovered_at": "2026-12-22T22:40:10.126985+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 4,
+      "novelty": 2,
+      "visual_potential": 3,
+      "curiosity_score": 4,
+      "save_score": 5,
+      "share_score": 4,
+      "information_value": 6,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 45,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "published": "Tue, 22 Dec 2026 12:00:00 GMT",
+        "freshness_score": 9,
+        "relevance_score": 7,
+        "impact_score": 2,
+        "story_type": "PRODUCT_UPDATE",
+        "pre_filter_score": 18
+      }
+    },
+    {
+      "content_id": "cand-73135d74bd7ee908",
+      "topic": "Opening an OpenAI Office in Canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "content_type": "LAST_24H",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "discovered_at": "2026-12-22T22:40:10.130846+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 4,
+      "novelty": 0,
+      "visual_potential": 3,
+      "curiosity_score": 4,
+      "save_score": 4,
+      "share_score": 4,
+      "information_value": 4,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 38,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+        "freshness_score": 8,
+        "relevance_score": 5,
+        "impact_score": 2,
+        "story_type": "TECH_NEWS",
+        "pre_filter_score": 15
+      }
     }
   ],
-  "count": 150
+  "count": 153
 }
