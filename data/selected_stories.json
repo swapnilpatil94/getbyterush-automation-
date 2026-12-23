@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "stories": [
     {
-      "source": "NVIDIA Blog",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "description": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But [&#8230;]",
-      "published": "Mon, 07 Dec 2026 23:05:46 +0000",
+      "source": "OpenAI News",
+      "title": "Advancing coding in low‑resource programming languages",
+      "url": "https://openai.com/index/low-resource-programming-languages",
+      "description": "Learn how OpenAI is improving ChatGPT across low-resource programming languages, with new evaluations for software engineering, SQLite, and COBOL migration.",
+      "published": "Mon, 19 Oct 2026 12:00:00 GMT",
       "freshness_score": 0,
-      "relevance_score": 14,
-      "impact_score": 7,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 21,
-      "content_id": "cand-240a1c2a60cb1f7b",
+      "relevance_score": 15,
+      "impact_score": 5,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 20,
+      "content_id": "cand-e3abd55c65cde524",
       "selection_meta": {
-        "rank": 3,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
+        "slot": "morning",
+        "slot_label": "Morning discovery",
         "category": "EVERGREEN_VALUE",
-        "quality_score": 63,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 63/100)",
-        "source": "NVIDIA Blog"
+        "quality_score": 55,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 55/100)",
+        "source": "OpenAI News"
       }
     }
   ]
