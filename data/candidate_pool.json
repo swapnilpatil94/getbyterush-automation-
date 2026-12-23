@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T14:46:10.646956+00:00",
+  "updated_at": "2026-12-23T22:27:52.875391+00:00",
   "candidates": [
     {
       "content_id": "cand-2865c849048d9521",
@@ -6421,7 +6421,50 @@
         "story_type": "SECURITY",
         "pre_filter_score": 19
       }
+    },
+    {
+      "content_id": "cand-5b87c15fb3a3d4c0",
+      "topic": "Animating worlds",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "content_type": "LAST_24H",
+      "source": "OpenAI News",
+      "source_url": "https://openai.com/index/animating-worlds",
+      "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "discovered_at": "2026-12-23T22:27:52.874851+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 4,
+      "novelty": 0,
+      "visual_potential": 3,
+      "curiosity_score": 4,
+      "save_score": 4,
+      "share_score": 4,
+      "information_value": 2,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 34,
+      "raw": {
+        "source": "OpenAI News",
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+        "freshness_score": 8,
+        "relevance_score": 3,
+        "impact_score": 2,
+        "story_type": "TECH_NEWS",
+        "pre_filter_score": 13
+      }
     }
   ],
-  "count": 148
+  "count": 149
 }
