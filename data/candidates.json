@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:40:10.008594+00:00",
+  "generated_at": "2026-12-23T04:17:34.574746+00:00",
   "count": 80,
   "stories": [
     {
@@ -8,11 +8,11 @@
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "description": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
       "published": "Tue, 22 Dec 2026 19:00:00 GMT",
-      "freshness_score": 10,
+      "freshness_score": 9,
       "relevance_score": 8,
       "impact_score": 0,
       "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 18
+      "pre_filter_score": 17
     },
     {
       "source": "OpenAI News",
@@ -20,35 +20,11 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "freshness_score": 9,
+      "freshness_score": 8,
       "relevance_score": 7,
       "impact_score": 2,
       "story_type": "PRODUCT_UPDATE",
-      "pre_filter_score": 18
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "freshness_score": 8,
-      "relevance_score": 5,
-      "impact_score": 2,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 15
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "freshness_score": 6,
-      "relevance_score": 18,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 27
+      "pre_filter_score": 17
     },
     {
       "source": "OpenAI News",
@@ -88,6 +64,18 @@
     },
     {
       "source": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "freshness_score": 6,
+      "relevance_score": 5,
+      "impact_score": 2,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 13
+    },
+    {
+      "source": "OpenAI News",
       "title": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development",
       "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
@@ -97,6 +85,18 @@
       "impact_score": 0,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 12
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "freshness_score": 5,
+      "relevance_score": 18,
+      "impact_score": 3,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 26
     },
     {
       "source": "OpenAI News",
