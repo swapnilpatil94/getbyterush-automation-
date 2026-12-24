@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:24:50.375474+00:00",
+  "generated_at": "2026-12-24T13:01:16.771032+00:00",
   "count": 1528,
   "stories": [
     {
@@ -192,7 +192,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "freshness_score": 6
+      "freshness_score": 5
     },
     {
       "source": "OpenAI News",
@@ -216,7 +216,7 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
       "published": "Mon, 21 Dec 2026 06:00:00 GMT",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "OpenAI News",
@@ -224,7 +224,7 @@
       "url": "https://openai.com/index/next-generation-game-development",
       "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "published": "Mon, 21 Dec 2026 05:44:00 GMT",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "OpenAI News",
