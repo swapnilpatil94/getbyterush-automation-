@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:27:52.765759+00:00",
+  "generated_at": "2026-12-24T04:24:50.621526+00:00",
   "count": 80,
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "freshness_score": 8,
-      "relevance_score": 3,
+      "freshness_score": 6,
+      "relevance_score": 13,
       "impact_score": 2,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 13
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 21
     },
     {
       "source": "OpenAI News",
@@ -37,30 +37,6 @@
       "impact_score": 0,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 14
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "freshness_score": 6,
-      "relevance_score": 5,
-      "impact_score": 2,
-      "story_type": "TECH_NEWS",
-      "pre_filter_score": 13
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 18,
-      "impact_score": 3,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 26
     },
     {
       "source": "OpenAI News",
@@ -97,6 +73,18 @@
       "impact_score": 0,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 13
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "description": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
+      "freshness_score": 5,
+      "relevance_score": 5,
+      "impact_score": 2,
+      "story_type": "TECH_NEWS",
+      "pre_filter_score": 12
     },
     {
       "source": "OpenAI News",
@@ -960,6 +948,18 @@
       "relevance_score": 11,
       "impact_score": 8,
       "story_type": "TECH_NEWS",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "published": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "SECURITY",
       "pre_filter_score": 19
     }
   ]
