@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:03:21.618219+00:00",
+  "generated_at": "2026-12-25T12:54:01.459734+00:00",
   "count": 1528,
   "stories": [
     {
@@ -192,7 +192,7 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "published": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "freshness_score": 5
+      "freshness_score": 0
     },
     {
       "source": "OpenAI News",
