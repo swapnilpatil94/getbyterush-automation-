@@ -1,93 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T14:46:18.751742+00:00",
+  "updated_at": "2026-12-26T21:15:59.910611+00:00",
   "candidates": [
-    {
-      "content_id": "cand-a99b2a4b2df7fd80",
-      "topic": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-      "content_type": "EVERGREEN_VALUE",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/cogent-security",
-      "published_at": "Tue, 10 Nov 2026 00:00:00 GMT",
-      "discovered_at": "2026-11-11T13:20:25.010265+00:00",
-      "evidence_available": true,
-      "evergreen": true,
-      "timeliness": 3,
-      "novelty": 0,
-      "visual_potential": 3,
-      "curiosity_score": 0,
-      "save_score": 7,
-      "share_score": 3,
-      "information_value": 14,
-      "credibility": 5,
-      "experiment_possible": false,
-      "reel_readiness": {
-        "screen_recording_possible": false,
-        "product_demo_possible": false,
-        "mobile_demo_possible": false,
-        "website_demo_possible": false,
-        "visual_demo_possible": false
-      },
-      "status": "POOLED",
-      "score": 52,
-      "raw": {
-        "source": "OpenAI News",
-        "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-        "url": "https://openai.com/index/cogent-security",
-        "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-        "published": "Tue, 10 Nov 2026 00:00:00 GMT",
-        "freshness_score": 6,
-        "relevance_score": 14,
-        "impact_score": 0,
-        "story_type": "MODEL_UPDATE",
-        "pre_filter_score": 20
-      }
-    },
-    {
-      "content_id": "cand-f1d6fde34836a879",
-      "topic": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "content_type": "EVERGREEN_VALUE",
-      "source": "OpenAI News",
-      "source_url": "https://openai.com/index/singapore-airlines-travel-work",
-      "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "discovered_at": "2026-11-11T13:20:25.012756+00:00",
-      "evidence_available": true,
-      "evergreen": true,
-      "timeliness": 3,
-      "novelty": 0,
-      "visual_potential": 3,
-      "curiosity_score": 4,
-      "save_score": 7,
-      "share_score": 4,
-      "information_value": 10,
-      "credibility": 5,
-      "experiment_possible": false,
-      "reel_readiness": {
-        "screen_recording_possible": false,
-        "product_demo_possible": false,
-        "mobile_demo_possible": false,
-        "website_demo_possible": false,
-        "visual_demo_possible": false
-      },
-      "status": "POOLED",
-      "score": 49,
-      "raw": {
-        "source": "OpenAI News",
-        "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-        "url": "https://openai.com/index/singapore-airlines-travel-work",
-        "description": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-        "published": "Tue, 10 Nov 2026 08:00:00 GMT",
-        "freshness_score": 6,
-        "relevance_score": 11,
-        "impact_score": 2,
-        "story_type": "MODEL_UPDATE",
-        "pre_filter_score": 19
-      }
-    },
     {
       "content_id": "cand-c1c80e32139842cb",
       "topic": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
@@ -5953,5 +5867,5 @@
       }
     }
   ],
-  "count": 137
+  "count": 135
 }
