@@ -1,19 +1,7 @@
 {
-  "generated_at": "2026-12-25T22:21:22.248663+00:00",
+  "generated_at": "2026-12-26T04:01:28.068494+00:00",
   "count": 80,
   "stories": [
-    {
-      "source": "OpenAI News",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "freshness_score": 5,
-      "relevance_score": 13,
-      "impact_score": 2,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 20
-    },
     {
       "source": "OpenAI News",
       "title": "New funding to build towards AGI",
@@ -960,6 +948,18 @@
       "relevance_score": 16,
       "impact_score": 3,
       "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 19
+    },
+    {
+      "source": "OpenAI News",
+      "title": "Introducing EVMbench",
+      "url": "https://openai.com/index/introducing-evmbench",
+      "description": "OpenAI and Paradigm introduce EVMbench, a benchmark evaluating AI agents’ ability to detect, patch, and exploit high-severity smart contract vulnerabilities.",
+      "published": "Wed, 18 Feb 2026 00:00:00 GMT",
+      "freshness_score": 0,
+      "relevance_score": 16,
+      "impact_score": 3,
+      "story_type": "AI_AGENTS",
       "pre_filter_score": 19
     }
   ]
