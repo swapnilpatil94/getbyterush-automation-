@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Retell uses OpenAI models to help power 100M monthly calls",
-      "url": "https://openai.com/index/retell-ai",
-      "description": "GPT-6 Astra tops Retell’s voice agent benchmark, while Codex helps it reach a $1.6M annual revenue run rate per employee.",
-      "published": "Tue, 27 Oct 2026 15:00:00 GMT",
+      "title": "How Check Point accelerates vulnerability research with Daybreak",
+      "url": "https://openai.com/index/check-point-daybreak",
+      "description": "With OpenAI Daybreak, Check Point speeds up the research behind new security protections, enabling its analysts to turn vulnerability intelligence into customer defenses faster.",
+      "published": "Tue, 27 Oct 2026 00:00:00 GMT",
       "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 6,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 22,
-      "content_id": "cand-ce0a3aa4b3e1528d",
+      "relevance_score": 14,
+      "impact_score": 7,
+      "story_type": "SECURITY",
+      "pre_filter_score": 21,
+      "content_id": "cand-2865c849048d9521",
       "selection_meta": {
-        "rank": 2,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
+        "slot": "morning",
+        "slot_label": "Morning discovery",
         "category": "EVERGREEN_VALUE",
-        "quality_score": 57,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 57/100)",
+        "quality_score": 56,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
         "source": "OpenAI News"
       }
     }
