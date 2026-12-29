@@ -2,26 +2,26 @@
   "date": "2026-12-29",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "Funding grants for new research into AI and teen development",
-      "url": "https://openai.com/index/teen-development-research-grants",
-      "description": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.",
-      "published": "Tue, 08 Sep 2026 09:00:00 GMT",
+      "source": "NVIDIA Blog",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "description": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots [&#8230;]",
+      "published": "Mon, 14 Dec 2026 17:00:57 +0000",
       "freshness_score": 0,
-      "relevance_score": 13,
-      "impact_score": 8,
-      "story_type": "BUSINESS",
-      "pre_filter_score": 21,
-      "content_id": "cand-48c2b241758cbad3",
+      "relevance_score": 19,
+      "impact_score": 5,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 24,
+      "content_id": "cand-2ac754dd2b93f774",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 54,
-        "why_selected": "EVERGREEN_VALUE — USEFUL, PROVABLE, EXPLAINABLE (score 54/100)",
-        "source": "OpenAI News"
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "DATA_RESEARCH",
+        "quality_score": 58,
+        "why_selected": "DATA_RESEARCH — SURPRISING, USEFUL, PROVABLE (score 58/100)",
+        "source": "NVIDIA Blog"
       }
     }
   ]
