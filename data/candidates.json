@@ -1,18 +1,42 @@
 {
-  "generated_at": "2026-12-29T14:20:28.343379+00:00",
+  "generated_at": "2026-12-29T22:58:02.553972+00:00",
   "count": 80,
   "stories": [
+    {
+      "source": "Google AI Blog",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "description": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "freshness_score": 9,
+      "relevance_score": 10,
+      "impact_score": 3,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 22
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "description": "Here are Google’s latest AI updates from December 2026",
+      "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "freshness_score": 9,
+      "relevance_score": 4,
+      "impact_score": 0,
+      "story_type": "PRODUCT_UPDATE",
+      "pre_filter_score": 13
+    },
     {
       "source": "Google AI Blog",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
       "description": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
       "published": "Mon, 28 Dec 2026 16:00:00 +0000",
-      "freshness_score": 8,
+      "freshness_score": 6,
       "relevance_score": 7,
       "impact_score": 2,
       "story_type": "TECH_NEWS",
-      "pre_filter_score": 17
+      "pre_filter_score": 15
     },
     {
       "source": "OpenAI News",
@@ -935,30 +959,6 @@
       "freshness_score": 0,
       "relevance_score": 12,
       "impact_score": 7,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Deep double descent",
-      "url": "https://openai.com/index/deep-double-descent",
-      "description": "We show that the double descent phenomenon occurs in CNNs, ResNets, and transformers: performance first improves, then gets worse, and then improves again with increasing model size, data size, or training time. This effect is often avoided through careful regularization. While this behavior appears to be fairly universal, we don’t yet fully understand why it happens, and view further study of this phenomenon as an important research direction.",
-      "published": "Thu, 05 Dec 2019 08:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 12,
-      "impact_score": 7,
-      "story_type": "RESEARCH",
-      "pre_filter_score": 19
-    },
-    {
-      "source": "OpenAI News",
-      "title": "Third-party cyber evaluations involving OpenAI models",
-      "url": "https://openai.com/index/third-party-cyber-evaluations-involving-openai-models",
-      "description": "OpenAI explains recent third-party cybersecurity evaluation incidents and outlines new safeguards to strengthen AI model testing and evaluation.",
-      "published": "Tue, 04 Aug 2026 19:00:00 GMT",
-      "freshness_score": 0,
-      "relevance_score": 16,
-      "impact_score": 3,
       "story_type": "MODEL_UPDATE",
       "pre_filter_score": 19
     }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T14:46:27.073589+00:00",
+  "updated_at": "2026-12-29T22:58:02.662730+00:00",
   "candidates": [
     {
       "content_id": "cand-fbd7b0c5f0c8fc36",
@@ -5825,7 +5825,93 @@
         "story_type": "AI_AGENTS",
         "pre_filter_score": 21
       }
+    },
+    {
+      "content_id": "cand-bddbfba6f6c9bc42",
+      "topic": "60 of our biggest announcements in 2026",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "content_type": "LAST_24H",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "published_at": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "discovered_at": "2026-12-29T22:58:02.658485+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 4,
+      "novelty": 2,
+      "visual_potential": 3,
+      "curiosity_score": 0,
+      "save_score": 5,
+      "share_score": 5,
+      "information_value": 9,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 49,
+      "raw": {
+        "source": "Google AI Blog",
+        "title": "60 of our biggest announcements in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "description": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+        "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+        "freshness_score": 9,
+        "relevance_score": 10,
+        "impact_score": 3,
+        "story_type": "MODEL_UPDATE",
+        "pre_filter_score": 22
+      }
+    },
+    {
+      "content_id": "cand-2fafea64cbc63f05",
+      "topic": "The latest AI news we announced in December 2026",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "content_type": "LAST_24H",
+      "source": "Google AI Blog",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "published_at": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "discovered_at": "2026-12-29T22:58:02.662193+00:00",
+      "evidence_available": true,
+      "evergreen": false,
+      "timeliness": 4,
+      "novelty": 2,
+      "visual_potential": 3,
+      "curiosity_score": 0,
+      "save_score": 4,
+      "share_score": 3,
+      "information_value": 4,
+      "credibility": 5,
+      "experiment_possible": false,
+      "reel_readiness": {
+        "screen_recording_possible": false,
+        "product_demo_possible": false,
+        "mobile_demo_possible": false,
+        "website_demo_possible": false,
+        "visual_demo_possible": false
+      },
+      "status": "POOLED",
+      "score": 35,
+      "raw": {
+        "source": "Google AI Blog",
+        "title": "The latest AI news we announced in December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "description": "Here are Google’s latest AI updates from December 2026",
+        "published": "Tue, 29 Dec 2026 15:00:00 +0000",
+        "freshness_score": 9,
+        "relevance_score": 4,
+        "impact_score": 0,
+        "story_type": "PRODUCT_UPDATE",
+        "pre_filter_score": 13
+      }
     }
   ],
-  "count": 134
+  "count": 136
 }
