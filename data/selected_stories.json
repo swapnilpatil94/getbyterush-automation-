@@ -3,24 +3,24 @@
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "published": "Tue, 15 Dec 2026 18:00:00 GMT",
       "freshness_score": 0,
       "relevance_score": 15,
-      "impact_score": 6,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 21,
-      "content_id": "cand-5efa1688fa3fa7ab",
+      "impact_score": 8,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 23,
+      "content_id": "cand-da5190f02a2adc7f",
       "selection_meta": {
-        "rank": 2,
+        "rank": 3,
         "total": null,
-        "slot": "evening",
-        "slot_label": "High-attention window",
-        "category": "CURIOSITY",
-        "quality_score": 55,
-        "why_selected": "CURIOSITY — HIGHLY_CURIOUS, PROVABLE (score 55/100)",
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 56,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
         "source": "OpenAI News"
       }
     }
