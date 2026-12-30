@@ -3,24 +3,24 @@
   "stories": [
     {
       "source": "OpenAI News",
-      "title": "Intuit and OpenAI join forces on new AI-powered experiences",
-      "url": "https://openai.com/index/intuit-partnership",
-      "description": "OpenAI and Intuit have entered a $100M+ multi-year partnership to launch Intuit app experiences in ChatGPT and expand Intuit’s use of OpenAI’s frontier models to power personalized financial tools.",
-      "published": "Tue, 18 Nov 2025 05:00:00 GMT",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "published": "Mon, 14 Dec 2026 18:00:00 GMT",
       "freshness_score": 0,
-      "relevance_score": 14,
+      "relevance_score": 15,
       "impact_score": 6,
-      "story_type": "MODEL_UPDATE",
-      "pre_filter_score": 20,
-      "content_id": "cand-02b4d2fece403d0e",
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 21,
+      "content_id": "cand-5efa1688fa3fa7ab",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 53,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 53/100)",
+        "slot": "evening",
+        "slot_label": "High-attention window",
+        "category": "CURIOSITY",
+        "quality_score": 55,
+        "why_selected": "CURIOSITY — HIGHLY_CURIOUS, PROVABLE (score 55/100)",
         "source": "OpenAI News"
       }
     }
