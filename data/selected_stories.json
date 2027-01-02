@@ -1,27 +1,27 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stories": [
     {
-      "source": "OpenAI News",
-      "title": "How we monitor internal coding agents for misalignment",
-      "url": "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment",
-      "description": "How OpenAI uses chain-of-thought monitoring to study misalignment in internal coding agents—analyzing real-world deployments to detect risks and strengthen AI safety safeguards.",
-      "published": "Thu, 19 Mar 2026 10:00:00 GMT",
+      "source": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
       "freshness_score": 0,
-      "relevance_score": 14,
-      "impact_score": 10,
-      "story_type": "RESEARCH",
-      "pre_filter_score": 24,
-      "content_id": "cand-31d7176b0fe37cac",
+      "relevance_score": 12,
+      "impact_score": 7,
+      "story_type": "AI_AGENTS",
+      "pre_filter_score": 19,
+      "content_id": "cand-0fe5ea558256b6d3",
       "selection_meta": {
-        "rank": 2,
+        "rank": 1,
         "total": null,
-        "slot": "night",
-        "slot_label": "Maximum push",
-        "category": "DATA_RESEARCH",
-        "quality_score": 54,
-        "why_selected": "DATA_RESEARCH — SURPRISING, USEFUL, PROVABLE (score 54/100)",
-        "source": "OpenAI News"
+        "slot": "morning",
+        "slot_label": "Morning discovery",
+        "category": "EVERGREEN_VALUE",
+        "quality_score": 56,
+        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
+        "source": "Google AI Blog"
       }
     }
   ]
