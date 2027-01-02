@@ -2,26 +2,26 @@
   "date": "2027-01-02",
   "stories": [
     {
-      "source": "Google AI Blog",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "source": "OpenAI News",
+      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
+      "url": "https://openai.com/index/ringg",
+      "description": "Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.",
+      "published": "Wed, 23 Sep 2026 12:00:00 GMT",
       "freshness_score": 0,
-      "relevance_score": 12,
-      "impact_score": 7,
-      "story_type": "AI_AGENTS",
-      "pre_filter_score": 19,
-      "content_id": "cand-0fe5ea558256b6d3",
+      "relevance_score": 16,
+      "impact_score": 5,
+      "story_type": "MODEL_UPDATE",
+      "pre_filter_score": 21,
+      "content_id": "cand-b30505bcae631ed4",
       "selection_meta": {
-        "rank": 1,
+        "rank": 2,
         "total": null,
-        "slot": "morning",
-        "slot_label": "Morning discovery",
-        "category": "EVERGREEN_VALUE",
-        "quality_score": 56,
-        "why_selected": "EVERGREEN_VALUE — SURPRISING, USEFUL, PROVABLE, EXPLAINABLE (score 56/100)",
-        "source": "Google AI Blog"
+        "slot": "night",
+        "slot_label": "Maximum push",
+        "category": "DATA_RESEARCH",
+        "quality_score": 54,
+        "why_selected": "DATA_RESEARCH — SURPRISING, USEFUL, PROVABLE (score 54/100)",
+        "source": "OpenAI News"
       }
     }
   ]
